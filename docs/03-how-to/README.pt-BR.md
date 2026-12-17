@@ -1,0 +1,136 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
+# 3. Receitas
+
+A maioria das mudanças mexe em poucos arquivos conhecidos. Cada receita os lista em ordem;
+rode `dotnet test` ao final de cada uma.
+
+## Adicionar uma tela
+
+1. Crie uma classe em `Scenes/` que herda de `Scene`.
+2. Monte um `Menu` no construtor; receba a tela para onde voltar.
+3. No `Update`, chame `_menu.Update(Input, Services.Audio)`; no `Draw`, desenhe o
+   `Services.Backdrop` e depois `_menu.Draw(renderer)`.
+4. Abra com `Services.Scenes.Switch(new MinhaTela(Services, this))`.
+
+```csharp
+_menu = new Menu { Top = 300f, OnBack = () => Services.Scenes.Switch(back) }
+    .Add(new ButtonItem(() => Text.Get("my.button"), DoSomething));
+```
+
+## Adicionar um texto traduzido
+
+1. Adicione a chave em **todos** os arquivos de `src/CrappyBird/Content/Lang/` (en, pt-BR,
+   es, it, de).
+2. Use `Text.Get("my.key")`, ou `Text.Format("my.key", valor)` para textos com `{0}`.
+3. Rode `dotnet test`: ele falha com chaves faltando, com chaves montadas a partir de enums
+   (cenário, etapa, regra, patente, rodada, persona, item da loja, causa da batida...), com
+   marcadores diferentes entre idiomas e com caracteres fora do Latin-1.
+
+Mantenha os textos de menu curtos: as linhas têm largura fixa. Textos longos são desenhados
+com `Renderer.DrawWrapped`, que quebra as linhas entre as palavras.
+
+## Adicionar um idioma
+
+Copie o `en.json`, traduza e registre o idioma em `Localization/LanguageCatalog.cs`.
+Alfabetos além do Latin-1 (cirílico, japonês...) também precisam de novas entradas
+`CharacterRegion` nos arquivos `.spritefont` e de uma fonte que os cubra.
+
+## Adicionar uma opção
+
+1. Adicione uma propriedade em `Settings/GameSettings.cs` e limite o valor no `Sanitize`.
+2. Adicione um método em `Scenes/GameServices.cs` que muda, aplica e salva.
+3. Adicione uma linha em `Scenes/OptionsScene.cs` e traduza o rótulo.
+
+## Adicionar uma regra especial
+
+1. Adicione um valor a `FlightModifier` em `Core/FlightModifier.cs`.
+2. Traduza-o em `FlightRules` no `FlightModifiers.Apply`. Se precisar de um número novo,
+   adicione-o ao record `FlightRules` (com um padrão em `FlightRules.Default`) e use-o em
+   `Core/Flight.cs` ou `Core/Course.cs`.
+3. Traduza `modifier.{Nome}` e `modifier.{Nome}.help`. A tela de voo livre a lista sozinha.
+4. Para usá-la na carreira, coloque-a em `DowntownTraffic` ou `MoonOrbits` em
+   `Core/Career/Stages.cs`, ou nas regras de uma etapa.
+
+## Adicionar um cenário
+
+1. Adicione um valor a `Scenery` (`Core/Scenery.cs`) e a sua mistura de alvos em
+   `Course.PickTargetKind`.
+2. Dê a ele cores em `Rendering/SceneryPalette.cs`, um fundo em `WorldArt.DrawBackground` e
+   pilares em `WorldArt.DrawGate`.
+3. Traduza `scenery.{Nome}`. O voo livre o lista sozinho.
+
+## Adicionar um tipo de alvo
+
+1. Adicione um valor a `TargetKind` e o seu tamanho, velocidade e pontos em `TargetSpec.Of`
+   (`Core/CourseObjects.cs`).
+2. Dê a ele um peso em `Course.PickTargetKind` e um desenho em `WorldArt.DrawTarget`.
+3. Os pontos dependem só do valor base, então o `Scoring` não muda.
+
+## Adicionar um item da loja
+
+1. Adicione um valor ao enum da sua seção em `Core/Shop/Cosmetics.cs` (`Hat`, `Eyewear`...).
+2. Dê a ele um preço no dicionário da seção em `Core/Shop/ShopCatalog.cs`.
+3. Desenhe-o em `Rendering/BirdArt.cs` (chapéus em `DrawHat`, óculos em `DrawEyewear`...).
+4. Traduza `item.{Seção}.{Nome}`.
+5. `ShopTests.The_whole_shop_can_be_bought_in_a_few_hours` confere se o preço total ainda
+   cabe na economia (veja o [capítulo 4](../04-career-and-shop/README.pt-BR.md#a-economia-de-moedas)).
+
+## Ajustar a dificuldade de uma etapa
+
+`StageCatalog.Get` em `Core/Career/Stages.cs` define as regras de cada etapa (velocidade,
+tamanho das passagens, barriga, vento, gaviões, comprimento do percurso). `Bands` define os
+rivais do mais fraco ao mais forte (tempo de reação, ruído de voo, margem de segurança, erro
+de mira, vontade de bombardear).
+
+Valide com uma simulação em vez de intuição: voe muitos duelos entre as CPUs de referência
+(`CpuProfile.Rookie`, `Challenger`, `Master`) e os rivais da etapa. O auxiliar
+`Simulation.Run` em `tests/CrappyBird.Tests/CpuTests.cs` roda um voo inteiro em poucos
+milissegundos:
+
+```csharp
+var stage = StageCatalog.Get(CareerStage.Beach);
+var rival = StageCatalog.CreateRivals(CareerStage.Beach, new Random(1))[^1];
+var result = Simulation.Run(stage.RulesAgainst(rival), stage.Scenery, seed: 7, CpuProfile.Master, rival.Style);
+```
+
+Os valores atuais e os seus resultados estão no [capítulo 4](../04-career-and-shop/README.pt-BR.md#balanceamento-por-simulação).
+
+## Criar uma persona, um campeão ou um capítulo
+
+- **Persona:** adicione um valor a `RivalPersona`, ajuste o perfil em
+  `StageCatalog.CreateStyle` e traduza `persona.{Nome}`, `persona.{Nome}.help` e quatro falas
+  por momento (`line.{Nome}.intro.0-3`, `line.{Nome}.win.0-3`, `line.{Nome}.lose.0-3`, de
+  acordo com `CareerText.LinesPerMoment`).
+- **Campeão:** declare-o em `Champions` (id, nome, persona, visual) com as falas
+  `boss.{id}.intro/win/lose`.
+- **Capítulo:** adicione `chapter.{Etapa}.title`, `chapter.{Etapa}.text` e `epilogue.{Etapa}`.
+  Uma etapa nova também precisa de `Bands`, de regras em `StageCatalog.Get` e de uma entrada
+  em `Reputation.Multiplier`.
+
+## Adicionar um som
+
+Adicione um `SoundCue`, sintetize-o no construtor do `AudioService` com
+`ToneGenerator.Generate` e toque com `Services.Audio.Play`, normalmente num tratador de
+evento da `FlightScene`. O ruído (`Waveform.Noise`) é bom para splats e batidas.
+
+## Mudar a música
+
+Edite as notas em `Audio/Music/MenuTheme.cs`. Os `MusicTests` garantem as regras: nada acima
+de G5, melodia na escala pentatônica de Sol maior e um loop completo de 64 tempos.
+
+## Publicar uma release
+
+1. Mantenha `<Version>` no `CrappyBird.csproj` e `GameInfo.Version` iguais (senão o script
+   falha).
+2. Na raiz do repositório, rode `./scripts/publish.ps1` (PowerShell 7). Ele roda os testes,
+   publica builds Release autocontidos (padrão `win-x64` e `linux-x64`, outros com
+   `-Runtimes`), adiciona README.md e LICENSE, remove os arquivos `.pdb` e XML e grava
+   `artifacts/release/<versão>/CrappyBird-<versão>-<runtime>.zip` com hashes SHA-256.
+3. Crie a tag `v<versão>` e anexe os zips a uma release do GitHub.
+
+Builds Release nunca contêm as teclas de debug F9/F10. Zips feitos no Windows perdem o bit
+de execução do Unix: jogadores de Linux e macOS rodam `chmod +x CrappyBird` uma vez.
+
+Próximo: [4. Carreira e loja](../04-career-and-shop/README.pt-BR.md)

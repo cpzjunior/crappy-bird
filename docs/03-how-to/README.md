@@ -1,0 +1,134 @@
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
+# 3. How-to recipes
+
+Most changes touch a few known files. Each recipe lists them in order; run `dotnet test`
+at the end of every one.
+
+## Add a screen
+
+1. Create a class in `Scenes/` that derives from `Scene`.
+2. Build a `Menu` in the constructor; receive the scene to return to.
+3. In `Update`, call `_menu.Update(Input, Services.Audio)`; in `Draw`, draw
+   `Services.Backdrop` and then `_menu.Draw(renderer)`.
+4. Open it with `Services.Scenes.Switch(new MyScene(Services, this))`.
+
+```csharp
+_menu = new Menu { Top = 300f, OnBack = () => Services.Scenes.Switch(back) }
+    .Add(new ButtonItem(() => Text.Get("my.button"), DoSomething));
+```
+
+## Add a translated text
+
+1. Add the key to **every** file in `src/CrappyBird/Content/Lang/` (en, pt-BR, es, it, de).
+2. Use `Text.Get("my.key")`, or `Text.Format("my.key", value)` for texts with `{0}`.
+3. Run `dotnet test`: it fails on missing keys, on keys built from enums (scenery, stage,
+   rule, rank, round, persona, shop item, crash cause...), on different placeholders between
+   languages and on characters outside Latin-1.
+
+Keep menu texts short: rows have fixed widths. Long texts are drawn with
+`Renderer.DrawWrapped`, which breaks lines between words.
+
+## Add a language
+
+Copy `en.json`, translate it and register the language in
+`Localization/LanguageCatalog.cs`. Scripts beyond Latin-1 (Cyrillic, Japanese...) also need
+new `CharacterRegion` entries in the `.spritefont` files and a font that covers them.
+
+## Add an option
+
+1. Add a property to `Settings/GameSettings.cs` and clamp it in `Sanitize`.
+2. Add a method in `Scenes/GameServices.cs` that changes, applies and saves it.
+3. Add a row to `Scenes/OptionsScene.cs` and translate its label.
+
+## Add a special rule
+
+1. Add a value to `FlightModifier` in `Core/FlightModifier.cs`.
+2. Map it to `FlightRules` in `FlightModifiers.Apply`. If it needs a new number, add it to
+   the `FlightRules` record (with a default in `FlightRules.Default`) and use it in
+   `Core/Flight.cs` or `Core/Course.cs`.
+3. Translate `modifier.{Name}` and `modifier.{Name}.help`. The free flight screen lists it
+   automatically.
+4. To use it in the career, put it in `DowntownTraffic` or `MoonOrbits` in
+   `Core/Career/Stages.cs`, or in the rules of a stage.
+
+## Add a scenery
+
+1. Add a value to `Scenery` (`Core/Scenery.cs`) and its target mix in
+   `Course.PickTargetKind`.
+2. Give it colors in `Rendering/SceneryPalette.cs`, a background in
+   `WorldArt.DrawBackground` and pillars in `WorldArt.DrawGate`.
+3. Translate `scenery.{Name}`. Free flight lists it automatically.
+
+## Add a kind of target
+
+1. Add a value to `TargetKind` and its size, speed and points in `TargetSpec.Of`
+   (`Core/CourseObjects.cs`).
+2. Give it a weight in `Course.PickTargetKind` and a drawing in `WorldArt.DrawTarget`.
+3. Points depend on the base value only, so `Scoring` needs no change.
+
+## Add a shop item
+
+1. Add a value to the enum of its shelf in `Core/Shop/Cosmetics.cs` (`Hat`, `Eyewear`...).
+2. Give it a price in the shelf's dictionary in `Core/Shop/ShopCatalog.cs`.
+3. Draw it in `Rendering/BirdArt.cs` (hats in `DrawHat`, glasses in `DrawEyewear`...).
+4. Translate `item.{Shelf}.{Name}`.
+5. `ShopTests.The_whole_shop_can_be_bought_in_a_few_hours` checks that the total price
+   still fits the economy (see [chapter 4](../04-career-and-shop/README.md#the-coin-economy)).
+
+## Tune the difficulty of a stage
+
+`StageCatalog.Get` in `Core/Career/Stages.cs` defines the rules of each stage (speed, opening
+size, belly, wind, hawks, course length). `Bands` defines the rivals from weakest to
+strongest (reaction time, flight noise, safety margin, aim error, eagerness to bomb).
+
+Validate with a simulation instead of intuition: fly many duels between the reference CPUs
+(`CpuProfile.Rookie`, `Challenger`, `Master`) and the stage's rivals. The helper
+`Simulation.Run` in `tests/CrappyBird.Tests/CpuTests.cs` runs a whole flight in a few
+milliseconds:
+
+```csharp
+var stage = StageCatalog.Get(CareerStage.Beach);
+var rival = StageCatalog.CreateRivals(CareerStage.Beach, new Random(1))[^1];
+var result = Simulation.Run(stage.RulesAgainst(rival), stage.Scenery, seed: 7, CpuProfile.Master, rival.Style);
+```
+
+The current values and their results are in [chapter 4](../04-career-and-shop/README.md#balance-by-simulation).
+
+## Create a rival persona, a champion or a chapter
+
+- **Persona:** add a `RivalPersona` value, bend the profile in `StageCatalog.CreateStyle` and
+  translate `persona.{Name}`, `persona.{Name}.help` and four lines per moment
+  (`line.{Name}.intro.0-3`, `line.{Name}.win.0-3`, `line.{Name}.lose.0-3`, matching
+  `CareerText.LinesPerMoment`).
+- **Champion:** declare it in `Champions` (id, name, persona, outfit) with
+  `boss.{id}.intro/win/lose` lines.
+- **Chapter:** add `chapter.{Stage}.title`, `chapter.{Stage}.text` and `epilogue.{Stage}`. A
+  new stage also needs `Bands`, `StageCatalog.Get` rules and a `Reputation.Multiplier` entry.
+
+## Add a sound
+
+Add a `SoundCue`, synthesize it in the `AudioService` constructor with
+`ToneGenerator.Generate` and play it with `Services.Audio.Play`, usually from an event
+handler in `FlightScene`. Noise (`Waveform.Noise`) is good for splats and crashes.
+
+## Change the music
+
+Edit the notes in `Audio/Music/MenuTheme.cs`. `MusicTests` guard the rules: nothing above
+G5, a melody on the G major pentatonic scale and a complete 64-beat loop.
+
+## Publish a release
+
+1. Keep `<Version>` in `CrappyBird.csproj` and `GameInfo.Version` equal (the script fails
+   otherwise).
+2. From the repository root, run `./scripts/publish.ps1` (PowerShell 7). It runs the tests,
+   publishes self-contained Release builds (default `win-x64` and `linux-x64`, others with
+   `-Runtimes`), adds README.md and LICENSE, removes `.pdb` and XML files and writes
+   `artifacts/release/<version>/CrappyBird-<version>-<runtime>.zip` with SHA-256 hashes.
+3. Tag `v<version>` and attach the zips to a GitHub release.
+
+Release builds never contain the F9/F10 debug keys. Zips made on Windows lose the Unix
+execute bit: Linux and macOS players run `chmod +x CrappyBird` once.
+
+Next: [4. Career and shop](../04-career-and-shop/README.md)

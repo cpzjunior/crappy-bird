@@ -1,2 +1,103 @@
-# crappy-bird
-A poop-bombing arcade game built with MonoGame (C#/.NET).
+| 🇺🇸 [en](README.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
+# Crappy Bird: Poop Bombing
+
+An endless-flight arcade game built with MonoGame (C#/.NET). You are a city pigeon: flap
+through the obstacles, drop bombs on the people, cars and statues below, chain perfect hits
+into combos and spend your coins on hats, glasses and golden feathers.
+
+This is a **didactic game**, built with the skill
+[create-didactic-monogame](https://github.com/cpzjunior/skills/tree/main/game-development/create-didactic-monogame): the code is fully
+documented, and the [documentation](#learn-from-the-code) explains how and why it is built
+this way.
+
+## Features
+
+- **Flappy-style flight:** gravity always pulls, each flap sets the same upward speed, and
+  the world scrolls past. Obstacles come in pairs (a pillar below, a block above) with an
+  opening to fly through.
+- **Bombing with real physics:** a bomb leaves with the bird's speed and loses it to air
+  drag, so it lands *behind* you: aim ahead. Hits are graded Perfect, Good or Hit, and hits
+  in a row build a combo up to x5.
+- **Career in duels:** five chapters (City Park, Downtown, Beach, Stormy Night and the
+  secret Moon Base). In each duel a rival pigeon flies the same course beside you as a
+  translucent ghost; the higher score wins. Earn **reputation** and ranks to open stages;
+  rivals have styles and things to say, and each stage has a named champion.
+- **Shop:** every flight pays coins. Buy 27 cosmetics on five shelves (feathers, hats,
+  glasses, bomb styles and trails); a steady player can buy everything in two or three hours.
+- **Free flight:** endless flight in any scenery, with speed, speed-up, opening size,
+  unlimited bombs or a belly of five, aim guide and special rules. Beat your own record in
+  each scenery.
+- **Special rules:** wind, narrow gaps, hawks, night, low gravity, rush hour and chaos.
+- **Options:** 5 languages (English, Português, Español, Italiano, Deutsch); master, music
+  and effects volumes; keyboard, mouse or gamepad; fullscreen; 4 menu color themes; and a
+  switch for motion effects (shake and lightning).
+- **No art or sound files:** everything is drawn with shapes and synthesized in code.
+
+## Requirements
+
+- [.NET 10 SDK](https://dotnet.microsoft.com/download)
+- Windows, Linux or macOS (MonoGame DesktopGL)
+
+## Run
+
+```bash
+dotnet run --project src/CrappyBird
+dotnet test
+```
+
+The first build restores the MonoGame content tools (`.config/dotnet-tools.json`) and
+builds the fonts.
+
+## How to play
+
+| | Keyboard | Mouse | Gamepad |
+|---|---|---|---|
+| Flap | Space, W or Up | Left click | A or RB |
+| Drop a bomb | S, Down or X | Right click | X, B or RT |
+| Menus | Arrows, Enter, Esc | Hover, click, wheel | D-pad, A, B |
+| Pause | Esc or P | — | Start |
+| Fullscreen | F11 or Alt+Enter | — | — |
+
+The keyboard is the default; change it in **Options**. Keep flapping to stay in the air and
+fly through the openings; touching a pillar, the ground or a hawk ends the flight. A bomb
+keeps part of your speed, so drop it a little *before* you are over the target. Perfect hits
+pay double and every hit in a row raises the combo; a miss resets it. Outside the park your
+**belly** holds only a few bombs: eat the floating bread crumbs to refill it.
+
+In Debug builds, **F9** wins and **F10** loses the current flight, handy for exploring the
+later chapters ([details](docs/04-career-and-shop/README.md#debug-mode)). To start over, use
+**Reset career** on the career screen (coins and cosmetics are kept).
+
+## Learn from the code
+
+| Chapter | What you will learn |
+|---|---|
+| [1. Architecture](docs/01-architecture/README.md) | Layers, the "Core doesn't know MonoGame" rule, patterns, what changed from the previous game |
+| [2. Flight physics](docs/02-flight-physics/README.md) | Game loop, flaps and gravity, bombs with drag, prediction, collisions, the procedural course |
+| [3. How-to recipes](docs/03-how-to/README.md) | Add a screen, a text, a language, an option, a rule, a target, a shop item, a chapter, a sound |
+| [4. Career and shop](docs/04-career-and-shop/README.md) | Stages, ghost duels, reputation, story as data, the coin economy, balance by simulation |
+| [5. Audio](docs/05-audio/README.md) | How sounds and music are synthesized without files |
+
+Rules enforced by the build: warnings are errors, no implicit usings, nullable reference
+types and **mandatory XML documentation** for every public member.
+
+## Release
+
+`scripts/publish.ps1` runs the tests and builds a self-contained zip per system in
+`artifacts/release/<version>/` ([details](docs/03-how-to/README.md#publish-a-release)).
+
+## Contributing and license
+
+Contributions are welcome: see [CONTRIBUTING](CONTRIBUTING.md). The code is under the
+[MIT License](LICENSE).
+
+## Credits
+
+Original concept: [Crappy Bird: Poop Bombing](https://github.com/cpzjunior/project-ideas/tree/main/game-concepts/beginner/crappy-bird-poop-bombing), from the
+[project-ideas](https://github.com/cpzjunior/project-ideas) repository.
+
+Fonts: [Archivo Black](https://github.com/Omnibus-Type/ArchivoBlack) and Anonymous Pro
+(Mark Simonson), both under the SIL Open Font License (see `src/CrappyBird/Content/Fonts`).
+Music and sound effects: original, generated by the game's code.
