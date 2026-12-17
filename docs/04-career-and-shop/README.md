@@ -105,9 +105,9 @@ duels per stage (6 seeds × the weakest rival, a middle one and the champion):
 |---|---|---|---|
 | City Park | 12/18 | 16/18 | 18/18 |
 | Downtown | 2/18 | 9/18 | 13/18 |
-| Beach | 1/18 | 9/18 | 15/18 |
-| Stormy Night | 7/18 | 11/18 | 14/18 |
-| Moon Base | 3/18 | 6/18 | 13/18 |
+| Beach | 3/18 | 7/18 | 13/18 |
+| Stormy Night | 5/18 | 10/18 | 14/18 |
+| Moon Base | 3/18 | 6/18 | 14/18 |
 
 The park is beatable by a beginner; from downtown on, a steady player wins about half of the
 duels, and the moon needs precision. The CPU does not see the darkness of the stormy night,

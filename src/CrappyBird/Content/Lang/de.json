@@ -1,6 +1,6 @@
 {
   "language.choose": "Wähle deine Sprache",
-  "menu.subtitle": "Kacka-Bombardement",
+  "menu.subtitle": "Poop Bombing",
   "menu.career": "Karriere",
   "menu.freeFlight": "Freier Flug",
   "menu.shop": "Laden",
@@ -24,7 +24,7 @@
   "control.mouse": "Maus",
   "control.gamepad": "Gamepad",
   "control.disconnected": "{0} (nicht verbunden)",
-  "control.help.keyboard": "Leertaste, W oder Hoch: flattern  ·  S, Runter oder X: Bombe abwerfen",
+  "control.help.keyboard": "Leertaste, W oder Hoch: flattern  ·  S, Runter oder P: Bombe abwerfen",
   "control.help.mouse": "Linksklick: flattern  ·  Rechtsklick: Bombe abwerfen",
   "control.help.gamepad": "A oder RB: flattern  ·  X, B oder RT: Bombe abwerfen",
   "display.windowed": "Fenster",

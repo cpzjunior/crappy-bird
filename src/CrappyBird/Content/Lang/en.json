@@ -24,7 +24,7 @@
   "control.mouse": "Mouse",
   "control.gamepad": "Gamepad",
   "control.disconnected": "{0} (not connected)",
-  "control.help.keyboard": "Space, W or Up: flap  ·  S, Down or X: drop a bomb",
+  "control.help.keyboard": "Space, W or Up: flap  ·  S, Down or P: drop a bomb",
   "control.help.mouse": "Left click: flap  ·  Right click: drop a bomb",
   "control.help.gamepad": "A or RB: flap  ·  X, B or RT: drop a bomb",
   "display.windowed": "Windowed",

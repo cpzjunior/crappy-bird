@@ -20,6 +20,12 @@ public static class FlightWorld
     /// <summary>Altitude of the birds at the start.</summary>
     public const float StartY = 300f;
 
+    /// <summary>
+    /// How far the rival of a duel starts from <see cref="StartY"/> (negative = higher). Both birds
+    /// fly at the same X, so without this offset the ghost would hide exactly behind the player.
+    /// </summary>
+    public const float RivalStartOffsetY = -70f;
+
     /// <summary>World units per displayed meter (distance score and HUD).</summary>
     public const float UnitsPerMeter = 20f;
 }

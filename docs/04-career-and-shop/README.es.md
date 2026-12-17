@@ -107,9 +107,9 @@ duelos por etapa (6 semillas × el rival más débil, uno intermedio y el campe�
 |---|---|---|---|
 | Parque de la ciudad | 12/18 | 16/18 | 18/18 |
 | Centro de la ciudad | 2/18 | 9/18 | 13/18 |
-| Playa | 1/18 | 9/18 | 15/18 |
-| Noche de tormenta | 7/18 | 11/18 | 14/18 |
-| Base lunar | 3/18 | 6/18 | 13/18 |
+| Playa | 3/18 | 7/18 | 13/18 |
+| Noche de tormenta | 5/18 | 10/18 | 14/18 |
+| Base lunar | 3/18 | 6/18 | 14/18 |
 
 El parque lo puede ganar un principiante; desde el centro, un jugador constante gana más o
 menos la mitad de los duelos, y la luna exige precisión. La CPU no ve la oscuridad de la

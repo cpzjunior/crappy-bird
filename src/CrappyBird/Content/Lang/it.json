@@ -1,6 +1,6 @@
 {
   "language.choose": "Scegli la tua lingua",
-  "menu.subtitle": "Bombardamento di Cacca",
+  "menu.subtitle": "Poop Bombing",
   "menu.career": "Carriera",
   "menu.freeFlight": "Volo libero",
   "menu.shop": "Negozio",
@@ -24,7 +24,7 @@
   "control.mouse": "Mouse",
   "control.gamepad": "Controller",
   "control.disconnected": "{0} (non collegato)",
-  "control.help.keyboard": "Spazio, W o Su: sbatti le ali  ·  S, Giù o X: sgancia una bomba",
+  "control.help.keyboard": "Spazio, W o Su: sbatti le ali  ·  S, Giù o P: sgancia una bomba",
   "control.help.mouse": "Clic sinistro: sbatti le ali  ·  Clic destro: sgancia una bomba",
   "control.help.gamepad": "A o RB: sbatti le ali  ·  X, B o RT: sgancia una bomba",
   "display.windowed": "Finestra",

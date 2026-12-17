@@ -79,6 +79,22 @@ internal sealed class FlightHarness
 public class BirdPhysicsTests
 {
     [Fact]
+    public void The_rival_starts_above_the_player_and_keeps_that_height_in_the_countdown()
+    {
+        var harness = new FlightHarness(flyers: 2);
+        var player = harness.Flight.Flyers[0].Bird;
+        var rival = harness.Flight.Flyers[1].Bird;
+
+        for (var i = 0; i < 90; i++)
+        {
+            harness.Update();
+            Assert.Equal(FlightWorld.StartY + FlightWorld.RivalStartOffsetY, rival.Position.Y - (player.Position.Y - FlightWorld.StartY), 3);
+        }
+
+        Assert.True(player.Position.Y - rival.Position.Y > player.Radius + rival.Radius);
+    }
+
+    [Fact]
     public void A_flap_replaces_the_vertical_speed()
     {
         var harness = new FlightHarness().Start();

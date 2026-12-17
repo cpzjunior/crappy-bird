@@ -81,8 +81,8 @@ public sealed class InputState
     /// <summary>Go back: Esc or the B / Back buttons.</summary>
     public bool Back => Pressed(Keys.Escape) || Pressed(Buttons.B) || Pressed(Buttons.Back);
 
-    /// <summary>Pause a flight: Esc, P or Start.</summary>
-    public bool Pause => Pressed(Keys.Escape) || Pressed(Keys.P) || Pressed(Buttons.Start);
+    /// <summary>Pause a flight: Esc or Start. P is not here because it drops a bomb.</summary>
+    public bool Pause => Pressed(Keys.Escape) || Pressed(Buttons.Start);
 
     /// <summary>Erase the last typed character.</summary>
     public bool Erase => Pressed(Keys.Back);

@@ -23,11 +23,16 @@ public sealed class Bird
 {
     /// <summary>Creates a bird at the start position.</summary>
     /// <param name="radius">Collision radius.</param>
-    public Bird(float radius)
+    /// <param name="startY">Altitude where this bird waits for the start.</param>
+    public Bird(float radius, float startY = FlightWorld.StartY)
     {
         Radius = radius;
-        Position = new Vector2(FlightWorld.StartX, FlightWorld.StartY);
+        StartY = startY;
+        Position = new Vector2(FlightWorld.StartX, startY);
     }
+
+    /// <summary>Altitude where this bird waits during the countdown.</summary>
+    public float StartY { get; }
 
     /// <summary>Center of the bird, in world units.</summary>
     public Vector2 Position { get; internal set; }
@@ -113,7 +118,7 @@ public sealed class Bird
     /// <param name="time">Seconds since the countdown started.</param>
     public void Hover(float time)
     {
-        Position = new Vector2(FlightWorld.StartX, FlightWorld.StartY + MathF.Sin(time * 4f) * 8f);
+        Position = new Vector2(FlightWorld.StartX, StartY + MathF.Sin(time * 4f) * 8f);
         Velocity = Vector2.Zero;
     }
 }

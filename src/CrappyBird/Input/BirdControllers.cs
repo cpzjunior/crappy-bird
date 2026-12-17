@@ -20,7 +20,7 @@ public static class BirdControllerFactory
 }
 
 /// <summary>
-/// Space, W or Up flaps; S, Down or X drops a bomb. Only the moment a key goes down counts:
+/// Space, W or Up flaps; S, Down or P drops a bomb. Only the moment a key goes down counts:
 /// holding a key does not repeat, so every flap is a decision.
 /// </summary>
 public sealed class KeyboardBirdController : IBirdController
@@ -37,7 +37,7 @@ public sealed class KeyboardBirdController : IBirdController
     /// <inheritdoc />
     public BirdCommand GetCommand(IFlightView flight, int flyerIndex, float deltaSeconds) => new(
         _input.Pressed(Keys.Space) || _input.Pressed(Keys.W) || _input.Pressed(Keys.Up),
-        _input.Pressed(Keys.S) || _input.Pressed(Keys.Down) || _input.Pressed(Keys.X));
+        _input.Pressed(Keys.S) || _input.Pressed(Keys.Down) || _input.Pressed(Keys.P));
 }
 
 /// <summary>Left click flaps, right click drops a bomb.</summary>

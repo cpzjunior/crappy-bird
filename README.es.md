@@ -59,9 +59,9 @@ La primera compilación restaura las herramientas de contenido de MonoGame
 | | Teclado | Ratón | Mando |
 |---|---|---|---|
 | Aletear | Espacio, W o Arriba | Clic izquierdo | A o RB |
-| Soltar una bomba | S, Abajo o X | Clic derecho | X, B o RT |
+| Soltar una bomba | S, Abajo o P | Clic derecho | X, B o RT |
 | Menús | Flechas, Enter, Esc | Pasar, clic, rueda | Cruceta, A, B |
-| Pausa | Esc o P | — | Start |
+| Pausa | Esc | — | Start |
 | Pantalla completa | F11 o Alt+Enter | — | — |
 
 El teclado es el control por defecto; cámbialo en **Opciones**. Sigue aleteando para

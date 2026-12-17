@@ -106,9 +106,9 @@ duelos por etapa (6 sementes × o rival mais fraco, um do meio e o campeão):
 |---|---|---|---|
 | Parque da Cidade | 12/18 | 16/18 | 18/18 |
 | Centro da Cidade | 2/18 | 9/18 | 13/18 |
-| Praia | 1/18 | 9/18 | 15/18 |
-| Noite de Tempestade | 7/18 | 11/18 | 14/18 |
-| Base Lunar | 3/18 | 6/18 | 13/18 |
+| Praia | 3/18 | 7/18 | 13/18 |
+| Noite de Tempestade | 5/18 | 10/18 | 14/18 |
+| Base Lunar | 3/18 | 6/18 | 14/18 |
 
 O parque é vencível por um iniciante; do centro em diante, um jogador constante ganha cerca
 de metade dos duelos, e a lua exige precisão. A CPU não enxerga a escuridão da noite de

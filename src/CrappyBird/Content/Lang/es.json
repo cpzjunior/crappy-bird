@@ -1,6 +1,6 @@
 {
   "language.choose": "Elige tu idioma",
-  "menu.subtitle": "Bombardeo de Caca",
+  "menu.subtitle": "Poop Bombing",
   "menu.career": "Carrera",
   "menu.freeFlight": "Vuelo libre",
   "menu.shop": "Tienda",
@@ -24,7 +24,7 @@
   "control.mouse": "Ratón",
   "control.gamepad": "Mando",
   "control.disconnected": "{0} (desconectado)",
-  "control.help.keyboard": "Espacio, W o Arriba: aletear  ·  S, Abajo o X: soltar una bomba",
+  "control.help.keyboard": "Espacio, W o Arriba: aletear  ·  S, Abajo o P: soltar una bomba",
   "control.help.mouse": "Clic izquierdo: aletear  ·  Clic derecho: soltar una bomba",
   "control.help.gamepad": "A o RB: aletear  ·  X, B o RT: soltar una bomba",
   "display.windowed": "Ventana",

@@ -58,9 +58,9 @@ La prima compilazione ripristina gli strumenti di contenuto di MonoGame
 | | Tastiera | Mouse | Controller |
 |---|---|---|---|
 | Sbattere le ali | Spazio, W o Su | Clic sinistro | A o RB |
-| Sganciare una bomba | S, Giù o X | Clic destro | X, B o RT |
+| Sganciare una bomba | S, Giù o P | Clic destro | X, B o RT |
 | Menu | Frecce, Invio, Esc | Passaggio, clic, rotella | Croce direzionale, A, B |
-| Pausa | Esc o P | — | Start |
+| Pausa | Esc | — | Start |
 | Schermo intero | F11 o Alt+Invio | — | — |
 
 La tastiera è il comando predefinito; cambialo in **Opzioni**. Continua a sbattere le ali per

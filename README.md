@@ -55,9 +55,9 @@ builds the fonts.
 | | Keyboard | Mouse | Gamepad |
 |---|---|---|---|
 | Flap | Space, W or Up | Left click | A or RB |
-| Drop a bomb | S, Down or X | Right click | X, B or RT |
+| Drop a bomb | S, Down or P | Right click | X, B or RT |
 | Menus | Arrows, Enter, Esc | Hover, click, wheel | D-pad, A, B |
-| Pause | Esc or P | — | Start |
+| Pause | Esc | — | Start |
 | Fullscreen | F11 or Alt+Enter | — | — |
 
 The keyboard is the default; change it in **Options**. Keep flapping to stay in the air and

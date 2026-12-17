@@ -57,9 +57,9 @@ O primeiro build restaura as ferramentas de conteúdo do MonoGame
 | | Teclado | Mouse | Controle |
 |---|---|---|---|
 | Bater as asas | Espaço, W ou Cima | Clique esquerdo | A ou RB |
-| Soltar uma bomba | S, Baixo ou X | Clique direito | X, B ou RT |
+| Soltar uma bomba | S, Baixo ou P | Clique direito | X, B ou RT |
 | Menus | Setas, Enter, Esc | Passar, clicar, roda | D-pad, A, B |
-| Pausa | Esc ou P | — | Start |
+| Pausa | Esc | — | Start |
 | Tela cheia | F11 ou Alt+Enter | — | — |
 
 O teclado é o padrão; mude em **Opções**. Continue batendo as asas para ficar no ar e passe

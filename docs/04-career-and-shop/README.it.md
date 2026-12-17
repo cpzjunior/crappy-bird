@@ -109,9 +109,9 @@ campione):
 |---|---|---|---|
 | Parco cittadino | 12/18 | 16/18 | 18/18 |
 | Centro città | 2/18 | 9/18 | 13/18 |
-| Spiaggia | 1/18 | 9/18 | 15/18 |
-| Notte di tempesta | 7/18 | 11/18 | 14/18 |
-| Base lunare | 3/18 | 6/18 | 13/18 |
+| Spiaggia | 3/18 | 7/18 | 13/18 |
+| Notte di tempesta | 5/18 | 10/18 | 14/18 |
+| Base lunare | 3/18 | 6/18 | 14/18 |
 
 Il parco è alla portata di un principiante; dal centro in poi, un giocatore costante vince
 circa metà dei duelli, e la luna richiede precisione. La CPU non vede il buio della notte di

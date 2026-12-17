@@ -31,6 +31,7 @@ public sealed class CpuController : IBirdController
     private Crumb? _crumbGoal;
     private float _planTimer;
     private float _desiredY = FlightWorld.StartY;
+    private bool _altitudeKnown;
 
     /// <summary>Whether the CPU tries a target and how wrong its estimate of the landing point is.</summary>
     private readonly record struct AimDecision(bool Attempt, float Offset);
@@ -54,6 +55,13 @@ public sealed class CpuController : IBirdController
         if (flight.Phase != FlightPhase.Flying || !me.IsFlying)
         {
             return BirdCommand.None;
+        }
+
+        if (!_altitudeKnown)
+        {
+            // Start from where this bird really is, not from the player's start altitude.
+            _desiredY = me.Bird.StartY;
+            _altitudeKnown = true;
         }
 
         _planTimer -= deltaSeconds;

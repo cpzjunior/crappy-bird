@@ -7,7 +7,7 @@ namespace CrappyBird.Settings;
 /// <summary>Input device that drives the player's bird.</summary>
 public enum ControlScheme
 {
-    /// <summary>Space, W or Up to flap; S, Down or X to drop a bomb (default).</summary>
+    /// <summary>Space, W or Up to flap; S, Down or P to drop a bomb (default).</summary>
     Keyboard,
 
     /// <summary>Left click to flap, right click to drop a bomb.</summary>

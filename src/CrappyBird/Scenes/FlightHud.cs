@@ -16,6 +16,12 @@ public sealed class FlightHud
     private const float PanelHeight = 78f;
     private const float GoSeconds = 0.8f;
 
+    /// <summary>Background of the controls hint: near-black, mostly opaque.</summary>
+    private static readonly Color HintPanel = new Color(12, 12, 20) * 0.8f;
+
+    /// <summary>Text of the controls hint: a bright yellow that reads on the dark panel.</summary>
+    private static readonly Color HintText = new(255, 214, 64);
+
     private readonly GameServices _services;
     private readonly FlightSetup _setup;
     private readonly int _personalBest;
@@ -199,6 +205,38 @@ public sealed class FlightHud
         renderer.DrawText(renderer.UiFont, Text.Get("flight.wind"), new Vector2(center.X - 80f, center.Y - 9f), renderer.Theme.TextDim, TextAlign.Right, 0.45f);
     }
 
+    /// <summary>
+    /// The controls hint shown during the countdown. It sits on its own dark panel with bright
+    /// yellow text, fixed for every theme, because the sky behind it changes with each scenery
+    /// (light in the park, black on a stormy night) and must never decide whether it can be read.
+    /// </summary>
+    private void DrawControlsHint(Renderer renderer)
+    {
+        const float scale = 0.8f;
+        const float maxWidth = 1000f;
+        const float top = 470f;
+        const float padding = 14f;
+
+        var hint = Text.Get($"control.help.{_services.Settings.Control.ToString().ToLowerInvariant()}");
+        var font = renderer.UiFont;
+        var lines = Renderer.WrapLines(font, hint, maxWidth, scale);
+        var width = 0f;
+        foreach (var line in lines)
+        {
+            width = MathF.Max(width, renderer.MeasureWidth(font, line, scale));
+        }
+
+        var height = lines.Count * font.LineSpacing * scale;
+        var panel = new Rectangle(
+            (int)(640f - width / 2f - padding * 1.5f),
+            (int)(top - padding),
+            (int)(width + padding * 3f),
+            (int)(height + padding * 2f));
+        renderer.FillRect(panel, HintPanel);
+        renderer.DrawRectOutline(panel, HintText * 0.6f, 2);
+        renderer.DrawWrapped(font, hint, 640f, top, maxWidth, HintText, scale);
+    }
+
     /// <summary>Countdown, "GO!", spectating banner and the end-of-flight message.</summary>
     private void DrawMessages(Renderer renderer, Flight flight, bool spectating)
     {
@@ -207,8 +245,7 @@ public sealed class FlightHud
         {
             var number = (int)MathF.Ceiling(Flight.CountdownSeconds - flight.PhaseElapsed);
             DrawBig(renderer, number.ToString(Text.Culture), theme.Text);
-            var hint = Text.Get($"control.help.{_services.Settings.Control.ToString().ToLowerInvariant()}");
-            renderer.DrawWrapped(renderer.UiFont, hint, 640f, 470f, 1000f, theme.Text, 0.7f);
+            DrawControlsHint(renderer);
             return;
         }
 

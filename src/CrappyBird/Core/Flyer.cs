@@ -28,7 +28,9 @@ public sealed class Flyer
     public Flyer(int index, FlightRules rules)
     {
         Index = index;
-        Bird = new Bird(rules.BirdRadius);
+        // The rival starts a little higher so the two birds never overlap on screen.
+        var startY = index == 0 ? FlightWorld.StartY : FlightWorld.StartY + FlightWorld.RivalStartOffsetY;
+        Bird = new Bird(rules.BirdRadius, startY);
         Ammo = rules.AmmoCapacity;
     }
 

@@ -1,6 +1,6 @@
 {
   "language.choose": "Escolha o seu idioma",
-  "menu.subtitle": "Bombardeio de Cocô",
+  "menu.subtitle": "Poop Bombing",
   "menu.career": "Carreira",
   "menu.freeFlight": "Voo livre",
   "menu.shop": "Loja",
@@ -24,7 +24,7 @@
   "control.mouse": "Mouse",
   "control.gamepad": "Controle",
   "control.disconnected": "{0} (desconectado)",
-  "control.help.keyboard": "Espaço, W ou Cima: bater as asas  ·  S, Baixo ou X: soltar uma bomba",
+  "control.help.keyboard": "Espaço, W ou Cima: bater as asas  ·  S, Baixo ou P: soltar uma bomba",
   "control.help.mouse": "Clique esquerdo: bater as asas  ·  Clique direito: soltar uma bomba",
   "control.help.gamepad": "A ou RB: bater as asas  ·  X, B ou RT: soltar uma bomba",
   "display.windowed": "Janela",
