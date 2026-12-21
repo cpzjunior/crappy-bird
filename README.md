@@ -35,6 +35,42 @@ this way.
   switch for motion effects (shake and lightning).
 - **No art or sound files:** everything is drawn with shapes and synthesized in code.
 
+## Screenshots
+
+> The captures show the game in Portuguese; switch the language in **Options**.
+
+<table>
+<tr>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093410.png" alt="Main menu"><br><sub>Main menu</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093538.png" alt="Crash into a pillar"><br><sub>Crash into a pillar</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093541.png" alt="New record and flight stats"><br><sub>New record and flight stats</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093618.png" alt="Duel against the rival's ghost"><br><sub>Duel against the rival's ghost</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Stormy Night: darkness and wind"><br><sub>Stormy Night: darkness and wind</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093826.png" alt="Moon Base: low gravity"><br><sub>Moon Base: low gravity</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093434.png" alt="Shop: glasses"><br><sub>Shop: glasses</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093558.png" alt="Career screen"><br><sub>Career screen</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093853.png" alt="Completed career (Legend rank)"><br><sub>Completed career (Legend rank)</sub></td>
+</tr>
+</table>
+
+## Videos
+
+> **Note:** the videos have no sound. MonoGame does not expose the mixed audio output, so the game's recorder (F3) captures only the picture.
+
+Click an image to open the video.
+
+<table>
+<tr>
+<td align="center"><a href="docs/media/videos/video-20261221-093905.mp4"><img src="docs/media/images/screenshot-20261221-093523.png" alt="Free flight in the City Park"></a><br><sub>▶ Free flight in the City Park</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261221-093942.mp4"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Free flight on a Stormy Night"></a><br><sub>▶ Free flight on a Stormy Night</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261221-094030.mp4"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Stormy Night with hawks"></a><br><sub>▶ Stormy Night with hawks</sub></td>
+</tr>
+</table>
+
 ## Requirements
 
 - [.NET 10 SDK](https://dotnet.microsoft.com/download)
@@ -59,6 +95,8 @@ builds the fonts.
 | Menus | Arrows, Enter, Esc | Hover, click, wheel | D-pad, A, B |
 | Pause | Esc | — | Start |
 | Fullscreen | F11 or Alt+Enter | — | — |
+| Screenshot | F2 | — | — |
+| Record video (needs ffmpeg) | F3 | — | — |
 
 The keyboard is the default; change it in **Options**. Keep flapping to stay in the air and
 fly through the openings; touching a pillar, the ground or a hawk ends the flight. A bomb

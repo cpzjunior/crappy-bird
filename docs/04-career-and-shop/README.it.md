@@ -24,6 +24,14 @@ Il parco è il tutorial: bombe infinite e guida di mira permettono a un nuovo gi
 imparare il ritardo della caduta senza pressione. Dal centro in poi, la pancia rende ogni
 bomba una decisione.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093558.png" alt="Schermata della carriera"><br><sub>Schermata della carriera</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093754.png" alt="Notte di tempesta: buio e vento"><br><sub>Notte di tempesta: buio e vento</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093826.png" alt="Base lunare: gravità bassa"><br><sub>Base lunare: gravità bassa</sub></td>
+</tr>
+</table>
+
 ## Duelli contro un fantasma
 
 Un duello della carriera è un `Flight` con due uccelli sullo stesso percorso con seme.
@@ -37,6 +45,13 @@ Se il giocatore si schianta, la telecamera segue il rivale a velocità tripla (I
 alla fine). Il risultato è lo stesso in entrambi i casi: alla simulazione non importa quanto
 velocemente gira.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093615.png" alt="Presentazione del rivale"><br><sub>Presentazione del rivale</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093618.png" alt="Duello contro il fantasma del rivale"><br><sub>Duello contro il fantasma del rivale</sub></td>
+</tr>
+</table>
+
 ## Tabellone
 
 Otto piccioni, eliminazione diretta: quarti di finale, semifinale e finale. Il giocatore è la
@@ -44,6 +59,12 @@ prima testa di serie, quindi il rivale più debole arriva per primo e il campion
 finale. I duelli tra due CPU sono decisi dal punteggio di forza, senza simularli. Tutto ciò
 che è casuale viene dal seme del tabellone: il salvataggio conserva solo tappa, seme e duelli
 vinti, e `Bracket.Restore` ricostruisce il resto.
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093607.png" alt="Tabellone del Parco cittadino"><br><sub>Tabellone del Parco cittadino</sub></td>
+</tr>
+</table>
 
 ## Reputazione e gradi
 
@@ -62,6 +83,12 @@ Le tappe si aprono con 0, 60, 180, 400 e 700 di reputazione; la Base lunare rich
 invito: il titolo della Notte di tempesta. Vincere il parco una volta dà da 70 a 85 di
 reputazione, abbastanza per il centro. Gradi: Pulcino, Habitué del parco (50), Ribelle dei
 tetti (150), Asso del cielo (350), Maestro bombardiere (700) e Leggenda (1200).
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093853.png" alt="Carriera completata (grado Leggenda)"><br><sub>Carriera completata (grado Leggenda)</sub></td>
+</tr>
+</table>
 
 ## La storia come dati
 
@@ -82,6 +109,27 @@ cosa dice il rivale (quattro battute per momento, mai la stessa due volte di fil
 Ogni tappa finisce con un campione con nome e battute fisse, perché portano avanti la trama:
 il Vecchio Gus, Don Pidgeone, Sandy Shades, Nightwing e il Comandante Coo.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093603.png" alt="Capitolo 1: Il re della fontana"><br><sub>Capitolo 1: Il re della fontana</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093658.png" alt="Capitolo 2: La Lega dei Tetti"><br><sub>Capitolo 2: La Lega dei Tetti</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093720.png" alt="Capitolo 3: Estate sul lungomare"><br><sub>Capitolo 3: Estate sul lungomare</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093743.png" alt="Capitolo 4: La Corsa di Mezzanotte"><br><sub>Capitolo 4: La Corsa di Mezzanotte</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093816.png" alt="Capitolo 5: La gravità è facoltativa"><br><sub>Capitolo 5: La gravità è facoltativa</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093655.png" alt="Campione: Parco cittadino"><br><sub>Campione: Parco cittadino</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093717.png" alt="Campione: Centro città"><br><sub>Campione: Centro città</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093739.png" alt="Campione: Spiaggia"><br><sub>Campione: Spiaggia</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093807.png" alt="Campione: Notte di tempesta"><br><sub>Campione: Notte di tempesta</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093846.png" alt="Campione: Base lunare"><br><sub>Campione: Base lunare</sub></td>
+</tr>
+</table>
+
 ## L'economia delle monete
 
 Ogni volo paga `punti / 10` monete, più 20 per la vittoria in un duello (`Coins.ForFlight`).
@@ -98,6 +146,13 @@ L'obiettivo era "un giocatore costante compra tutto il negozio in poche ore". I 
 `ShopTests.The_whole_shop_can_be_bought_in_a_few_hours` ripete questo calcolo con voli
 simulati e fallisce se un cambio di prezzi lo porta fuori dall'intervallo da 1 a 4 ore.
 Azzerare la carriera non toglie mai monete né oggetti: sono salvati in un file separato.
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093434.png" alt="Negozio: occhiali"><br><sub>Negozio: occhiali</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093450.png" alt="Negozio: piume"><br><sub>Negozio: piume</sub></td>
+</tr>
+</table>
 
 ## Bilanciamento per simulazione
 

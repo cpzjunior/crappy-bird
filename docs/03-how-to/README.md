@@ -19,6 +19,12 @@ _menu = new Menu { Top = 300f, OnBack = () => Services.Scenes.Switch(back) }
     .Add(new ButtonItem(() => Text.Get("my.button"), DoSomething));
 ```
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093555.png" alt="Naming your pigeon"><br><sub>Naming your pigeon</sub></td>
+</tr>
+</table>
+
 ## Add a translated text
 
 1. Add the key to **every** file in `src/CrappyBird/Content/Lang/` (en, pt-BR, es, it, de).
@@ -42,6 +48,12 @@ new `CharacterRegion` entries in the `.spritefont` files and a font that covers 
 2. Add a method in `Scenes/GameServices.cs` that changes, applies and saves it.
 3. Add a row to `Scenes/OptionsScene.cs` and translate its label.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093414.png" alt="Options"><br><sub>Options</sub></td>
+</tr>
+</table>
+
 ## Add a special rule
 
 1. Add a value to `FlightModifier` in `Core/FlightModifier.cs`.
@@ -52,6 +64,12 @@ new `CharacterRegion` entries in the `.spritefont` files and a font that covers 
    automatically.
 4. To use it in the career, put it in `DowntownTraffic` or `MoonOrbits` in
    `Core/Career/Stages.cs`, or in the rules of a stage.
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093501.png" alt="Free flight settings"><br><sub>Free flight settings</sub></td>
+</tr>
+</table>
 
 ## Add a scenery
 
@@ -146,6 +164,15 @@ process, which encodes them. Things to know:
   behind. Frames are never dropped, but a slow machine plays slower while recording.
 - Closing the game stops the recording and still leaves a playable file.
 
+> **Note:** the videos have no sound. MonoGame does not expose the mixed audio output, so the game's recorder (F3) captures only the picture.
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093410.png" alt="Main menu"><br><sub>Main menu</sub></td>
+<td align="center"><a href="../media/videos/video-20261221-093905.mp4"><img src="../media/images/screenshot-20261221-093523.png" alt="Free flight in the City Park"></a><br><sub>▶ Free flight in the City Park</sub></td>
+</tr>
+</table>
+
 ## Publish a release
 
 1. Keep `<Version>` in `CrappyBird.csproj` and `GameInfo.Version` equal (the script fails
@@ -154,7 +181,7 @@ process, which encodes them. Things to know:
    publishes self-contained Release builds (default `win-x64` and `linux-x64`, others with
    `-Runtimes`), adds README.md and LICENSE, removes `.pdb` and XML files and writes
    `artifacts/release/<version>/CrappyBird-<version>-<runtime>.zip` with SHA-256 hashes.
-3. Tag `v<version>` and attach the zips to a GitHub release.
+3. Tag `<version>` (for example `1.1.0`, without a "v") and attach the zips to a GitHub release.
 
 Release builds never contain the F9/F10 debug keys. Zips made on Windows lose the Unix
 execute bit: Linux and macOS players run `chmod +x CrappyBird` once.

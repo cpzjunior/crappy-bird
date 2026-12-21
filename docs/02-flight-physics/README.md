@@ -63,6 +63,12 @@ The course generator works with distances, not times, so it uses Torricelli's eq
 know how fast the birds will be at a gate: `v = √(v0² + 2 · a · d)` (`SpeedAtDistance`).
 Solving `d = v0 · t + a · t² / 2` for `t` gives `TimeToReach`, used to place the hawks.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093523.png" alt="Countdown with the controls hint"><br><sub>Countdown with the controls hint</sub></td>
+</tr>
+</table>
+
 ## Bombs: falling with air drag
 
 A bomb leaves the bird with the bird's forward speed and a small downward push. Gravity
@@ -106,6 +112,12 @@ Hits in a row multiply the points by 1, 2, 3, 4 and then 5. A bomb that lands on
 or on a gate resets the combo. Base points: person 25, car 15, statue 10, VIP 60 (rare). The
 total score is **one point per meter** (20 units), plus bombs, plus 5 per crumb.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093541.png" alt="New record and flight stats"><br><sub>New record and flight stats</sub></td>
+</tr>
+</table>
+
 ## Collisions
 
 - **Ground:** the bird crashes when its circle touches `GroundY`.
@@ -118,6 +130,12 @@ total score is **one point per meter** (20 units), plus bombs, plus 5 per crumb.
 No physics sub-steps are needed here (Air Hockey Pro needed four): the fastest bird moves
 about 7 units per step and its radius is 17, and a bomb moves at most 16 units per step
 toward targets at least 42 units tall. Nothing can jump through anything.
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093538.png" alt="Crash into a pillar"><br><sub>Crash into a pillar</sub></td>
+</tr>
+</table>
 
 ## A course that builds itself
 

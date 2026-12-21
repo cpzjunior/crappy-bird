@@ -66,6 +66,12 @@ tempi, quindi usa l'equazione di Torricelli per sapere a che velocità gli uccel
 a una porta: `v = √(v0² + 2 · a · d)` (`SpeedAtDistance`). Ricavare `t` da
 `d = v0 · t + a · t² / 2` dà `TimeToReach`, usato per posizionare i falchi.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093523.png" alt="Conto alla rovescia con l'aiuto dei comandi"><br><sub>Conto alla rovescia con l'aiuto dei comandi</sub></td>
+</tr>
+</table>
+
 ## Bombe: cadere con la resistenza dell'aria
 
 La bomba lascia l'uccello con la sua velocità in avanti e una piccola spinta verso il basso.
@@ -111,6 +117,12 @@ I colpi consecutivi moltiplicano i punti per 1, 2, 3, 4 e poi 5. Una bomba che c
 su una porta azzera la combo. Punti base: persona 25, auto 15, statua 10, VIP 60 (raro). Il
 punteggio totale è **un punto per metro** (20 unità), più le bombe, più 5 per briciola.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093541.png" alt="Nuovo record e statistiche del volo"><br><sub>Nuovo record e statistiche del volo</sub></td>
+</tr>
+</table>
+
 ## Collisioni
 
 - **Suolo:** l'uccello si schianta quando il suo cerchio tocca `GroundY`.
@@ -124,6 +136,12 @@ punteggio totale è **un punto per metro** (20 unità), più le bombe, più 5 pe
 Qui non servono sotto-passi di fisica (Air Hockey Pro ne usava quattro): l'uccello più veloce
 avanza di circa 7 unità per passo e il suo raggio è 17, e una bomba avanza al massimo di 16
 unità per passo verso bersagli alti almeno 42 unità. Niente può attraversare niente.
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093538.png" alt="Schianto contro un pilastro"><br><sub>Schianto contro un pilastro</sub></td>
+</tr>
+</table>
 
 ## Un percorso che si costruisce da solo
 

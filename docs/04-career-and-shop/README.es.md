@@ -24,6 +24,14 @@ El parque es el tutorial: las bombas infinitas y la guía de puntería dejan que
 nuevo aprenda el retraso de la caída sin presión. Desde el centro, la barriga convierte cada
 bomba en una decisión.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093558.png" alt="Pantalla de la carrera"><br><sub>Pantalla de la carrera</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093754.png" alt="Noche de tormenta: oscuridad y viento"><br><sub>Noche de tormenta: oscuridad y viento</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093826.png" alt="Base lunar: gravedad baja"><br><sub>Base lunar: gravedad baja</sub></td>
+</tr>
+</table>
+
 ## Duelos contra un fantasma
 
 Un duelo de la carrera es un `Flight` con dos pájaros en el mismo recorrido con semilla.
@@ -36,6 +44,13 @@ distancia; en un empate perfecto, el jugador.
 Si el jugador choca, la cámara sigue al rival a triple velocidad (Enter salta al final). El
 resultado es el mismo de las dos maneras: a la simulación no le importa lo rápido que corra.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093615.png" alt="Presentación del rival"><br><sub>Presentación del rival</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093618.png" alt="Duelo contra el fantasma del rival"><br><sub>Duelo contra el fantasma del rival</sub></td>
+</tr>
+</table>
+
 ## Cuadro
 
 Ocho palomas, eliminación directa: cuartos de final, semifinal y final. El jugador es el
@@ -43,6 +58,12 @@ primer cabeza de serie, así que el rival más débil llega primero y el campeó
 final. Los duelos entre dos CPU se deciden por nota, sin simularlos. Todo lo aleatorio sale
 de la semilla del cuadro: la partida guardada solo almacena etapa, semilla y duelos ganados,
 y `Bracket.Restore` reconstruye el resto.
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093607.png" alt="Cuadro del Parque de la ciudad"><br><sub>Cuadro del Parque de la ciudad</sub></td>
+</tr>
+</table>
 
 ## Reputación y rangos
 
@@ -61,6 +82,12 @@ Las etapas se abren con 0, 60, 180, 400 y 700 de reputación; la Base lunar tamb
 invitación: el título de la Noche de tormenta. Ganar el parque una vez da de 70 a 85 de
 reputación, suficiente para el centro. Rangos: Polluelo, Habitual del parque (50), Rebelde de
 los tejados (150), As del cielo (350), Maestro bombardero (700) y Leyenda (1200).
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093853.png" alt="Carrera completa (rango Leyenda)"><br><sub>Carrera completa (rango Leyenda)</sub></td>
+</tr>
+</table>
 
 ## La historia como datos
 
@@ -81,6 +108,27 @@ lo que dice el rival (cuatro frases por momento, nunca la misma dos veces seguid
 Cada etapa termina con un campeón con nombre y frases fijas, porque llevan la trama: el Viejo
 Gus, Don Pidgeone, Sandy Shades, Nightwing y el Comandante Coo.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093603.png" alt="Capítulo 1: El rey de la fuente"><br><sub>Capítulo 1: El rey de la fuente</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093658.png" alt="Capítulo 2: La Liga de los Tejados"><br><sub>Capítulo 2: La Liga de los Tejados</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093720.png" alt="Capítulo 3: Verano en el paseo"><br><sub>Capítulo 3: Verano en el paseo</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093743.png" alt="Capítulo 4: La Carrera de Medianoche"><br><sub>Capítulo 4: La Carrera de Medianoche</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093816.png" alt="Capítulo 5: La gravedad es opcional"><br><sub>Capítulo 5: La gravedad es opcional</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093655.png" alt="Campeón: Parque de la ciudad"><br><sub>Campeón: Parque de la ciudad</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093717.png" alt="Campeón: Centro de la ciudad"><br><sub>Campeón: Centro de la ciudad</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093739.png" alt="Campeón: Playa"><br><sub>Campeón: Playa</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093807.png" alt="Campeón: Noche de tormenta"><br><sub>Campeón: Noche de tormenta</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093846.png" alt="Campeón: Base lunar"><br><sub>Campeón: Base lunar</sub></td>
+</tr>
+</table>
+
 ## La economía de monedas
 
 Cada vuelo paga `puntos / 10` monedas, más 20 por una victoria en duelo (`Coins.ForFlight`).
@@ -97,6 +145,13 @@ El objetivo era "un jugador constante compra toda la tienda en pocas horas". Los
 `ShopTests.The_whole_shop_can_be_bought_in_a_few_hours` repite este cálculo con vuelos
 simulados y falla si un cambio de precios lo saca del rango de 1 a 4 horas. Reiniciar la
 carrera nunca quita monedas ni objetos: se guardan en un archivo aparte.
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093434.png" alt="Tienda: gafas"><br><sub>Tienda: gafas</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093450.png" alt="Tienda: plumas"><br><sub>Tienda: plumas</sub></td>
+</tr>
+</table>
 
 ## Equilibrio por simulación
 

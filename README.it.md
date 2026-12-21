@@ -38,6 +38,42 @@ costruito così.
   colore del menu; e un interruttore per gli effetti di movimento (scosse e lampi).
 - **Nessun file di grafica o audio:** tutto è disegnato con forme e sintetizzato nel codice.
 
+## Screenshot
+
+> Le catture mostrano il gioco in portoghese; cambia la lingua in **Opzioni**.
+
+<table>
+<tr>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093410.png" alt="Menu principale"><br><sub>Menu principale</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093538.png" alt="Schianto contro un pilastro"><br><sub>Schianto contro un pilastro</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093541.png" alt="Nuovo record e statistiche del volo"><br><sub>Nuovo record e statistiche del volo</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093618.png" alt="Duello contro il fantasma del rivale"><br><sub>Duello contro il fantasma del rivale</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Notte di tempesta: buio e vento"><br><sub>Notte di tempesta: buio e vento</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093826.png" alt="Base lunare: gravità bassa"><br><sub>Base lunare: gravità bassa</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093434.png" alt="Negozio: occhiali"><br><sub>Negozio: occhiali</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093558.png" alt="Schermata della carriera"><br><sub>Schermata della carriera</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093853.png" alt="Carriera completata (grado Leggenda)"><br><sub>Carriera completata (grado Leggenda)</sub></td>
+</tr>
+</table>
+
+## Video
+
+> **Nota:** i video non hanno audio. MonoGame non espone il mix audio, quindi il registratore del gioco (F3) cattura solo l'immagine.
+
+Clicca su un'immagine per aprire il video.
+
+<table>
+<tr>
+<td align="center"><a href="docs/media/videos/video-20261221-093905.mp4"><img src="docs/media/images/screenshot-20261221-093523.png" alt="Volo libero nel Parco cittadino"></a><br><sub>▶ Volo libero nel Parco cittadino</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261221-093942.mp4"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Volo libero nella Notte di tempesta"></a><br><sub>▶ Volo libero nella Notte di tempesta</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261221-094030.mp4"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Notte di tempesta con falchi"></a><br><sub>▶ Notte di tempesta con falchi</sub></td>
+</tr>
+</table>
+
 ## Requisiti
 
 - [.NET 10 SDK](https://dotnet.microsoft.com/download)
@@ -62,6 +98,8 @@ La prima compilazione ripristina gli strumenti di contenuto di MonoGame
 | Menu | Frecce, Invio, Esc | Passaggio, clic, rotella | Croce direzionale, A, B |
 | Pausa | Esc | — | Start |
 | Schermo intero | F11 o Alt+Invio | — | — |
+| Screenshot | F2 | — | — |
+| Registrare un video (serve ffmpeg) | F3 | — | — |
 
 La tastiera è il comando predefinito; cambialo in **Opzioni**. Continua a sbattere le ali per
 restare in aria e attraversa i passaggi; toccare un pilastro, il suolo o un falco chiude il

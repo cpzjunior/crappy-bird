@@ -23,6 +23,14 @@ Each stage changes the rules, not only the rivals, so it feels like a new level
 The park is the tutorial: endless bombs and the aim guide let a new player learn the drop lag
 without pressure. From downtown on, the belly makes every bomb a decision.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093558.png" alt="Career screen"><br><sub>Career screen</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093754.png" alt="Stormy Night: darkness and wind"><br><sub>Stormy Night: darkness and wind</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093826.png" alt="Moon Base: low gravity"><br><sub>Moon Base: low gravity</sub></td>
+</tr>
+</table>
+
 ## Duels against a ghost
 
 A career duel is a `Flight` with two birds on the same seeded course. Both fly at the same
@@ -34,6 +42,13 @@ the higher score; on a tie, the longer distance; on a perfect tie, the player.
 If the player crashes, the camera follows the rival at triple speed (Enter skips to the
 end). The result is the same either way: the simulation does not care how fast it runs.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093615.png" alt="Rival introduction"><br><sub>Rival introduction</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093618.png" alt="Duel against the rival's ghost"><br><sub>Duel against the rival's ghost</sub></td>
+</tr>
+</table>
+
 ## Bracket
 
 Eight pigeons, single elimination: quarterfinal, semifinal, final. The player is seeded
@@ -41,6 +56,12 @@ first, so the weakest rival comes first and the champion only in the final. Duel
 two CPUs are decided by rating without being simulated. Everything random comes from the
 bracket's seed: a save stores only stage, seed and duels won, and `Bracket.Restore`
 rebuilds the rest.
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093607.png" alt="City Park bracket"><br><sub>City Park bracket</sub></td>
+</tr>
+</table>
 
 ## Reputation and ranks
 
@@ -59,6 +80,12 @@ Stages open at 0, 60, 180, 400 and 700 reputation; the Moon Base also needs an i
 the Stormy Night title. Winning the park once gives 70 to 85 reputation, enough for
 downtown. Ranks: Fledgling, Park Regular (50), Rooftop Rebel (150), Sky Ace (350), Master
 Bomber (700) and Legend (1200).
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093853.png" alt="Completed career (Legend rank)"><br><sub>Completed career (Legend rank)</sub></td>
+</tr>
+</table>
 
 ## Story as data
 
@@ -79,6 +106,27 @@ the rival says (four lines per moment, never the same line twice in a row):
 Each stage ends with a named champion with fixed lines, because they carry the plot: Old
 Gus, Don Pidgeone, Sandy Shades, Nightwing and Commander Coo.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093603.png" alt="Chapter 1: King of the Fountain"><br><sub>Chapter 1: King of the Fountain</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093658.png" alt="Chapter 2: The Rooftop League"><br><sub>Chapter 2: The Rooftop League</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093720.png" alt="Chapter 3: Summer on the Boardwalk"><br><sub>Chapter 3: Summer on the Boardwalk</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093743.png" alt="Chapter 4: The Midnight Run"><br><sub>Chapter 4: The Midnight Run</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093816.png" alt="Chapter 5: Gravity Is Optional"><br><sub>Chapter 5: Gravity Is Optional</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093655.png" alt="City Park champion"><br><sub>City Park champion</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093717.png" alt="Downtown champion"><br><sub>Downtown champion</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093739.png" alt="Beach champion"><br><sub>Beach champion</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093807.png" alt="Stormy Night champion"><br><sub>Stormy Night champion</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093846.png" alt="Moon Base champion"><br><sub>Moon Base champion</sub></td>
+</tr>
+</table>
+
 ## The coin economy
 
 Every flight pays `score / 10` coins, plus 20 for a duel victory (`Coins.ForFlight`). One rule
@@ -95,6 +143,13 @@ The target was "a steady player buys the whole shop in a few hours". The numbers
 `ShopTests.The_whole_shop_can_be_bought_in_a_few_hours` repeats this calculation with
 simulated flights and fails if a price change pushes it outside 1 to 4 hours. Resetting the
 career never takes coins or items away: they are saved in a separate file.
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093434.png" alt="Shop: glasses"><br><sub>Shop: glasses</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-093450.png" alt="Shop: feathers"><br><sub>Shop: feathers</sub></td>
+</tr>
+</table>
 
 ## Balance by simulation
 

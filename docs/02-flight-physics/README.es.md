@@ -66,6 +66,12 @@ tiempos, así que usa la ecuación de Torricelli para saber a qué velocidad lle
 pájaros a una puerta: `v = √(v0² + 2 · a · d)` (`SpeedAtDistance`). Despejar `t` en
 `d = v0 · t + a · t² / 2` da `TimeToReach`, que sirve para colocar los halcones.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093523.png" alt="Cuenta atrás con la ayuda de controles"><br><sub>Cuenta atrás con la ayuda de controles</sub></td>
+</tr>
+</table>
+
 ## Bombas: caer con resistencia del aire
 
 La bomba sale del pájaro con su velocidad hacia delante y un pequeño empujón hacia abajo. La
@@ -113,6 +119,12 @@ suelo o en una puerta reinicia el combo. Puntos base: persona 25, coche 15, esta
 (raro). La puntuación total es **un punto por metro** (20 unidades), más las bombas, más 5 por
 miga.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093541.png" alt="Nuevo récord y estadísticas del vuelo"><br><sub>Nuevo récord y estadísticas del vuelo</sub></td>
+</tr>
+</table>
+
 ## Colisiones
 
 - **Suelo:** el pájaro choca cuando su círculo toca `GroundY`.
@@ -125,6 +137,12 @@ miga.
 Aquí no hacen falta subpasos de física (Air Hockey Pro necesitaba cuatro): el pájaro más
 rápido avanza unas 7 unidades por paso y su radio es 17, y una bomba avanza como mucho 16
 unidades por paso hacia blancos de al menos 42 unidades de alto. Nada puede atravesar nada.
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093538.png" alt="Choque contra un pilar"><br><sub>Choque contra un pilar</sub></td>
+</tr>
+</table>
 
 ## Un recorrido que se construye solo
 

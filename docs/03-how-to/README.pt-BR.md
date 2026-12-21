@@ -19,6 +19,12 @@ _menu = new Menu { Top = 300f, OnBack = () => Services.Scenes.Switch(back) }
     .Add(new ButtonItem(() => Text.Get("my.button"), DoSomething));
 ```
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093555.png" alt="Nome do seu pombo"><br><sub>Nome do seu pombo</sub></td>
+</tr>
+</table>
+
 ## Adicionar um texto traduzido
 
 1. Adicione a chave em **todos** os arquivos de `src/CrappyBird/Content/Lang/` (en, pt-BR,
@@ -43,6 +49,12 @@ Alfabetos além do Latin-1 (cirílico, japonês...) também precisam de novas en
 2. Adicione um método em `Scenes/GameServices.cs` que muda, aplica e salva.
 3. Adicione uma linha em `Scenes/OptionsScene.cs` e traduza o rótulo.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093414.png" alt="Opções"><br><sub>Opções</sub></td>
+</tr>
+</table>
+
 ## Adicionar uma regra especial
 
 1. Adicione um valor a `FlightModifier` em `Core/FlightModifier.cs`.
@@ -52,6 +64,12 @@ Alfabetos além do Latin-1 (cirílico, japonês...) também precisam de novas en
 3. Traduza `modifier.{Nome}` e `modifier.{Nome}.help`. A tela de voo livre a lista sozinha.
 4. Para usá-la na carreira, coloque-a em `DowntownTraffic` ou `MoonOrbits` em
    `Core/Career/Stages.cs`, ou nas regras de uma etapa.
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093501.png" alt="Configuração do voo livre"><br><sub>Configuração do voo livre</sub></td>
+</tr>
+</table>
 
 ## Adicionar um cenário
 
@@ -148,6 +166,15 @@ codifica. Pontos importantes:
   Nenhum frame é perdido, mas numa máquina lenta o jogo fica mais lento durante a gravação.
 - Fechar o jogo encerra a gravação e ainda deixa um arquivo que toca normalmente.
 
+> **Nota:** os vídeos não têm som. O MonoGame não expõe a mixagem de áudio, então o gravador do jogo (F3) captura só a imagem.
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093410.png" alt="Menu principal"><br><sub>Menu principal</sub></td>
+<td align="center"><a href="../media/videos/video-20261221-093905.mp4"><img src="../media/images/screenshot-20261221-093523.png" alt="Voo livre no Parque da Cidade"></a><br><sub>▶ Voo livre no Parque da Cidade</sub></td>
+</tr>
+</table>
+
 ## Publicar uma release
 
 1. Mantenha `<Version>` no `CrappyBird.csproj` e `GameInfo.Version` iguais (senão o script
@@ -156,7 +183,7 @@ codifica. Pontos importantes:
    publica builds Release autocontidos (padrão `win-x64` e `linux-x64`, outros com
    `-Runtimes`), adiciona README.md e LICENSE, remove os arquivos `.pdb` e XML e grava
    `artifacts/release/<versão>/CrappyBird-<versão>-<runtime>.zip` com hashes SHA-256.
-3. Crie a tag `v<versão>` e anexe os zips a uma release do GitHub.
+3. Crie a tag `<versão>` (por exemplo `1.1.0`, sem "v") e anexe os zips a uma release do GitHub.
 
 Builds Release nunca contêm as teclas de debug F9/F10. Zips feitos no Windows perdem o bit
 de execução do Unix: jogadores de Linux e macOS rodam `chmod +x CrappyBird` uma vez.

@@ -39,6 +39,42 @@ construido así.
   menú; y un interruptor para los efectos de movimiento (temblor y relámpagos).
 - **Sin archivos de arte ni de sonido:** todo se dibuja con formas y se sintetiza en código.
 
+## Capturas de pantalla
+
+> Las capturas muestran el juego en portugués; cambia el idioma en **Opciones**.
+
+<table>
+<tr>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093410.png" alt="Menú principal"><br><sub>Menú principal</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093538.png" alt="Choque contra un pilar"><br><sub>Choque contra un pilar</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093541.png" alt="Nuevo récord y estadísticas del vuelo"><br><sub>Nuevo récord y estadísticas del vuelo</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093618.png" alt="Duelo contra el fantasma del rival"><br><sub>Duelo contra el fantasma del rival</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Noche de tormenta: oscuridad y viento"><br><sub>Noche de tormenta: oscuridad y viento</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093826.png" alt="Base lunar: gravedad baja"><br><sub>Base lunar: gravedad baja</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093434.png" alt="Tienda: gafas"><br><sub>Tienda: gafas</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093558.png" alt="Pantalla de la carrera"><br><sub>Pantalla de la carrera</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-093853.png" alt="Carrera completa (rango Leyenda)"><br><sub>Carrera completa (rango Leyenda)</sub></td>
+</tr>
+</table>
+
+## Vídeos
+
+> **Nota:** los vídeos no tienen sonido. MonoGame no expone la mezcla de audio, así que el grabador del juego (F3) captura solo la imagen.
+
+Haz clic en una imagen para abrir el vídeo.
+
+<table>
+<tr>
+<td align="center"><a href="docs/media/videos/video-20261221-093905.mp4"><img src="docs/media/images/screenshot-20261221-093523.png" alt="Vuelo libre en el Parque de la ciudad"></a><br><sub>▶ Vuelo libre en el Parque de la ciudad</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261221-093942.mp4"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Vuelo libre en la Noche de tormenta"></a><br><sub>▶ Vuelo libre en la Noche de tormenta</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261221-094030.mp4"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Noche de tormenta con halcones"></a><br><sub>▶ Noche de tormenta con halcones</sub></td>
+</tr>
+</table>
+
 ## Requisitos
 
 - [.NET 10 SDK](https://dotnet.microsoft.com/download)
@@ -63,6 +99,8 @@ La primera compilación restaura las herramientas de contenido de MonoGame
 | Menús | Flechas, Enter, Esc | Pasar, clic, rueda | Cruceta, A, B |
 | Pausa | Esc | — | Start |
 | Pantalla completa | F11 o Alt+Enter | — | — |
+| Captura de pantalla | F2 | — | — |
+| Grabar vídeo (requiere ffmpeg) | F3 | — | — |
 
 El teclado es el control por defecto; cámbialo en **Opciones**. Sigue aleteando para
 mantenerte en el aire y pasa por los pasos; tocar un pilar, el suelo o un halcón termina el

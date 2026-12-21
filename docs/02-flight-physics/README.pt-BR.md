@@ -66,6 +66,12 @@ então usa a equação de Torricelli para saber a velocidade dos pássaros num p
 `v = √(v0² + 2 · a · d)` (`SpeedAtDistance`). Resolver `d = v0 · t + a · t² / 2` para `t` dá
 `TimeToReach`, usado para posicionar os gaviões.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093523.png" alt="Contagem com a dica dos controles"><br><sub>Contagem com a dica dos controles</sub></td>
+</tr>
+</table>
+
 ## Bombas: caindo com resistência do ar
 
 A bomba sai do pássaro com a velocidade dele para a frente e um pequeno empurrão para baixo.
@@ -111,6 +117,12 @@ Acertos seguidos multiplicam os pontos por 1, 2, 3, 4 e depois 5. Uma bomba que 
 ou num portão zera o combo. Pontos base: pessoa 25, carro 15, estátua 10, VIP 60 (raro). A
 pontuação total é **um ponto por metro** (20 unidades), mais as bombas, mais 5 por migalha.
 
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093541.png" alt="Novo recorde e estatísticas do voo"><br><sub>Novo recorde e estatísticas do voo</sub></td>
+</tr>
+</table>
+
 ## Colisões
 
 - **Chão:** o pássaro bate quando o seu círculo toca `GroundY`.
@@ -125,6 +137,12 @@ Não são necessários sub-passos de física aqui (o Air Hockey Pro precisava de
 pássaro mais rápido anda cerca de 7 unidades por passo e o seu raio é 17, e uma bomba anda
 no máximo 16 unidades por passo rumo a alvos de pelo menos 42 unidades de altura. Nada
 consegue atravessar nada.
+
+<table>
+<tr>
+<td align="center"><img src="../media/images/screenshot-20261221-093538.png" alt="Batida num pilar"><br><sub>Batida num pilar</sub></td>
+</tr>
+</table>
 
 ## Um percurso que se constrói sozinho
 
