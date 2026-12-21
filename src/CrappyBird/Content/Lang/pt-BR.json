@@ -319,5 +319,10 @@
   "champion.title": "CAMPEÃO!",
   "champion.continue": "Próxima etapa",
   "champion.career": "Carreira",
-  "champion.final": "Você é o maior bombardeiro do céu... e além!"
+  "champion.final": "Você é o maior bombardeiro do céu... e além!",
+  "capture.screenshotSaved": "Screenshot salva",
+  "capture.recordingStarted": "Gravando... F3 para parar",
+  "capture.videoSaved": "Vídeo salvo",
+  "capture.ffmpegMissing": "ffmpeg não encontrado: instale para gravar",
+  "capture.failed": "Falha na captura"
 }

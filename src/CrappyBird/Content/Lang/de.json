@@ -319,5 +319,10 @@
   "champion.title": "CHAMPION!",
   "champion.continue": "Nächste Etappe",
   "champion.career": "Karriere",
-  "champion.final": "Du bist der größte Bomber am Himmel... und darüber hinaus!"
+  "champion.final": "Du bist der größte Bomber am Himmel... und darüber hinaus!",
+  "capture.screenshotSaved": "Screenshot gespeichert",
+  "capture.recordingStarted": "Aufnahme... F3 zum Beenden",
+  "capture.videoSaved": "Video gespeichert",
+  "capture.ffmpegMissing": "ffmpeg nicht gefunden: zum Aufnehmen installieren",
+  "capture.failed": "Aufnahme fehlgeschlagen"
 }

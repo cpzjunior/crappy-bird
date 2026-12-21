@@ -319,5 +319,10 @@
   "champion.title": "CAMPIONE!",
   "champion.continue": "Tappa successiva",
   "champion.career": "Carriera",
-  "champion.final": "Sei il miglior bombardiere del cielo... e oltre!"
+  "champion.final": "Sei il miglior bombardiere del cielo... e oltre!",
+  "capture.screenshotSaved": "Screenshot salvato",
+  "capture.recordingStarted": "Registrazione... F3 per fermare",
+  "capture.videoSaved": "Video salvato",
+  "capture.ffmpegMissing": "ffmpeg non trovato: installalo per registrare",
+  "capture.failed": "Cattura non riuscita"
 }
