@@ -68,7 +68,7 @@ a una porta: `v = √(v0² + 2 · a · d)` (`SpeedAtDistance`). Ricavare `t` da
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093523.png" alt="Conto alla rovescia con l'aiuto dei comandi"><br><sub>Conto alla rovescia con l'aiuto dei comandi</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221650.png" alt="Conto alla rovescia con l'aiuto dei comandi"><br><sub>Conto alla rovescia con l'aiuto dei comandi</sub></td>
 </tr>
 </table>
 
@@ -119,7 +119,7 @@ punteggio totale è **un punto per metro** (20 unità), più le bombe, più 5 pe
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093541.png" alt="Nuovo record e statistiche del volo"><br><sub>Nuovo record e statistiche del volo</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221707.png" alt="Fine del volo e statistiche"><br><sub>Fine del volo e statistiche</sub></td>
 </tr>
 </table>
 
@@ -139,7 +139,7 @@ unità per passo verso bersagli alti almeno 42 unità. Niente può attraversare 
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093538.png" alt="Schianto contro un pilastro"><br><sub>Schianto contro un pilastro</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221704.png" alt="Schianto contro un pilastro"><br><sub>Schianto contro un pilastro</sub></td>
 </tr>
 </table>
 

@@ -37,23 +37,19 @@ this way.
 
 ## Screenshots
 
-> The captures show the game in Portuguese; switch the language in **Options**.
-
 <table>
 <tr>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093410.png" alt="Main menu"><br><sub>Main menu</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093538.png" alt="Crash into a pillar"><br><sub>Crash into a pillar</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093541.png" alt="New record and flight stats"><br><sub>New record and flight stats</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221607.png" alt="Main menu"><br><sub>Main menu</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221704.png" alt="Crash into a pillar"><br><sub>Crash into a pillar</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221707.png" alt="End of a flight and its stats"><br><sub>End of a flight and its stats</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093618.png" alt="Duel against the rival's ghost"><br><sub>Duel against the rival's ghost</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Stormy Night: darkness and wind"><br><sub>Stormy Night: darkness and wind</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093826.png" alt="Moon Base: low gravity"><br><sub>Moon Base: low gravity</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221948.png" alt="Duel against the rival's ghost"><br><sub>Duel against the rival's ghost</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221655.png" alt="Stormy Night: darkness and wind"><br><sub>Stormy Night: darkness and wind</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221636.png" alt="Shop: glasses"><br><sub>Shop: glasses</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093434.png" alt="Shop: glasses"><br><sub>Shop: glasses</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093558.png" alt="Career screen"><br><sub>Career screen</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093853.png" alt="Completed career (Legend rank)"><br><sub>Completed career (Legend rank)</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221720.png" alt="Career screen"><br><sub>Career screen</sub></td>
 </tr>
 </table>
 
@@ -65,9 +61,9 @@ Click an image to open the video.
 
 <table>
 <tr>
-<td align="center"><a href="docs/media/videos/video-20261221-093905.mp4"><img src="docs/media/images/screenshot-20261221-093523.png" alt="Free flight in the City Park"></a><br><sub>▶ Free flight in the City Park</sub></td>
-<td align="center"><a href="docs/media/videos/video-20261221-093942.mp4"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Free flight on a Stormy Night"></a><br><sub>▶ Free flight on a Stormy Night</sub></td>
-<td align="center"><a href="docs/media/videos/video-20261221-094030.mp4"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Stormy Night with hawks"></a><br><sub>▶ Stormy Night with hawks</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261222-074624.mp4"><img src="docs/media/images/screenshot-20261222-074636.png" alt="Career: City Park quarterfinal against Mona Wing"></a><br><sub>▶ Career: City Park quarterfinal against Mona Wing</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261221-222207.mp4"><img src="docs/media/images/screenshot-20261221-221655.png" alt="Stormy Night with hawks"></a><br><sub>▶ Stormy Night with hawks</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261221-222248.mp4"><img src="docs/media/images/screenshot-20261221-222257.png" alt="Free flight at the Beach"></a><br><sub>▶ Free flight at the Beach</sub></td>
 </tr>
 </table>
 

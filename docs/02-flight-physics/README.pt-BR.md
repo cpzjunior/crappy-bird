@@ -68,7 +68,7 @@ então usa a equação de Torricelli para saber a velocidade dos pássaros num p
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093523.png" alt="Contagem com a dica dos controles"><br><sub>Contagem com a dica dos controles</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221650.png" alt="Contagem com a dica dos controles"><br><sub>Contagem com a dica dos controles</sub></td>
 </tr>
 </table>
 
@@ -119,7 +119,7 @@ pontuação total é **um ponto por metro** (20 unidades), mais as bombas, mais 
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093541.png" alt="Novo recorde e estatísticas do voo"><br><sub>Novo recorde e estatísticas do voo</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221707.png" alt="Fim do voo e estatísticas"><br><sub>Fim do voo e estatísticas</sub></td>
 </tr>
 </table>
 
@@ -140,7 +140,7 @@ consegue atravessar nada.
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093538.png" alt="Batida num pilar"><br><sub>Batida num pilar</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221704.png" alt="Batida num pilar"><br><sub>Batida num pilar</sub></td>
 </tr>
 </table>
 

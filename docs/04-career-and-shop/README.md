@@ -25,9 +25,8 @@ without pressure. From downtown on, the belly makes every bomb a decision.
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093558.png" alt="Career screen"><br><sub>Career screen</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093754.png" alt="Stormy Night: darkness and wind"><br><sub>Stormy Night: darkness and wind</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093826.png" alt="Moon Base: low gravity"><br><sub>Moon Base: low gravity</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221720.png" alt="Career screen"><br><sub>Career screen</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221655.png" alt="Stormy Night: darkness and wind"><br><sub>Stormy Night: darkness and wind</sub></td>
 </tr>
 </table>
 
@@ -44,8 +43,8 @@ end). The result is the same either way: the simulation does not care how fast i
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093615.png" alt="Rival introduction"><br><sub>Rival introduction</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093618.png" alt="Duel against the rival's ghost"><br><sub>Duel against the rival's ghost</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221732.png" alt="Rival introduction"><br><sub>Rival introduction</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221948.png" alt="Duel against the rival's ghost"><br><sub>Duel against the rival's ghost</sub></td>
 </tr>
 </table>
 
@@ -59,7 +58,7 @@ rebuilds the rest.
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093607.png" alt="City Park bracket"><br><sub>City Park bracket</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221726.png" alt="City Park bracket"><br><sub>City Park bracket</sub></td>
 </tr>
 </table>
 
@@ -80,12 +79,6 @@ Stages open at 0, 60, 180, 400 and 700 reputation; the Moon Base also needs an i
 the Stormy Night title. Winning the park once gives 70 to 85 reputation, enough for
 downtown. Ranks: Fledgling, Park Regular (50), Rooftop Rebel (150), Sky Ace (350), Master
 Bomber (700) and Legend (1200).
-
-<table>
-<tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093853.png" alt="Completed career (Legend rank)"><br><sub>Completed career (Legend rank)</sub></td>
-</tr>
-</table>
 
 ## Story as data
 
@@ -108,22 +101,8 @@ Gus, Don Pidgeone, Sandy Shades, Nightwing and Commander Coo.
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093603.png" alt="Chapter 1: King of the Fountain"><br><sub>Chapter 1: King of the Fountain</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093658.png" alt="Chapter 2: The Rooftop League"><br><sub>Chapter 2: The Rooftop League</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093720.png" alt="Chapter 3: Summer on the Boardwalk"><br><sub>Chapter 3: Summer on the Boardwalk</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093743.png" alt="Chapter 4: The Midnight Run"><br><sub>Chapter 4: The Midnight Run</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093816.png" alt="Chapter 5: Gravity Is Optional"><br><sub>Chapter 5: Gravity Is Optional</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093655.png" alt="City Park champion"><br><sub>City Park champion</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093717.png" alt="Downtown champion"><br><sub>Downtown champion</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093739.png" alt="Beach champion"><br><sub>Beach champion</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093807.png" alt="Stormy Night champion"><br><sub>Stormy Night champion</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093846.png" alt="Moon Base champion"><br><sub>Moon Base champion</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221723.png" alt="Chapter 1: King of the Fountain"><br><sub>Chapter 1: King of the Fountain</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-222018.png" alt="City Park champion"><br><sub>City Park champion</sub></td>
 </tr>
 </table>
 
@@ -146,8 +125,8 @@ career never takes coins or items away: they are saved in a separate file.
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093434.png" alt="Shop: glasses"><br><sub>Shop: glasses</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093450.png" alt="Shop: feathers"><br><sub>Shop: feathers</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221636.png" alt="Shop: glasses"><br><sub>Shop: glasses</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221624.png" alt="Shop: feathers"><br><sub>Shop: feathers</sub></td>
 </tr>
 </table>
 

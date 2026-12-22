@@ -41,23 +41,21 @@ construido así.
 
 ## Capturas de pantalla
 
-> Las capturas muestran el juego en portugués; cambia el idioma en **Opciones**.
+> Las capturas muestran el juego en inglés; cambia el idioma en **Opciones**.
 
 <table>
 <tr>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093410.png" alt="Menú principal"><br><sub>Menú principal</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093538.png" alt="Choque contra un pilar"><br><sub>Choque contra un pilar</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093541.png" alt="Nuevo récord y estadísticas del vuelo"><br><sub>Nuevo récord y estadísticas del vuelo</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221607.png" alt="Menú principal"><br><sub>Menú principal</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221704.png" alt="Choque contra un pilar"><br><sub>Choque contra un pilar</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221707.png" alt="Fin del vuelo y estadísticas"><br><sub>Fin del vuelo y estadísticas</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093618.png" alt="Duelo contra el fantasma del rival"><br><sub>Duelo contra el fantasma del rival</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Noche de tormenta: oscuridad y viento"><br><sub>Noche de tormenta: oscuridad y viento</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093826.png" alt="Base lunar: gravedad baja"><br><sub>Base lunar: gravedad baja</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221948.png" alt="Duelo contra el fantasma del rival"><br><sub>Duelo contra el fantasma del rival</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221655.png" alt="Noche de tormenta: oscuridad y viento"><br><sub>Noche de tormenta: oscuridad y viento</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221636.png" alt="Tienda: gafas"><br><sub>Tienda: gafas</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093434.png" alt="Tienda: gafas"><br><sub>Tienda: gafas</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093558.png" alt="Pantalla de la carrera"><br><sub>Pantalla de la carrera</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093853.png" alt="Carrera completa (rango Leyenda)"><br><sub>Carrera completa (rango Leyenda)</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221720.png" alt="Pantalla de la carrera"><br><sub>Pantalla de la carrera</sub></td>
 </tr>
 </table>
 
@@ -69,9 +67,9 @@ Haz clic en una imagen para abrir el vídeo.
 
 <table>
 <tr>
-<td align="center"><a href="docs/media/videos/video-20261221-093905.mp4"><img src="docs/media/images/screenshot-20261221-093523.png" alt="Vuelo libre en el Parque de la ciudad"></a><br><sub>▶ Vuelo libre en el Parque de la ciudad</sub></td>
-<td align="center"><a href="docs/media/videos/video-20261221-093942.mp4"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Vuelo libre en la Noche de tormenta"></a><br><sub>▶ Vuelo libre en la Noche de tormenta</sub></td>
-<td align="center"><a href="docs/media/videos/video-20261221-094030.mp4"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Noche de tormenta con halcones"></a><br><sub>▶ Noche de tormenta con halcones</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261222-074624.mp4"><img src="docs/media/images/screenshot-20261222-074636.png" alt="Carrera: cuartos del Parque de la ciudad contra Mona Wing"></a><br><sub>▶ Carrera: cuartos del Parque de la ciudad contra Mona Wing</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261221-222207.mp4"><img src="docs/media/images/screenshot-20261221-221655.png" alt="Noche de tormenta con halcones"></a><br><sub>▶ Noche de tormenta con halcones</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261221-222248.mp4"><img src="docs/media/images/screenshot-20261221-222257.png" alt="Vuelo libre en la Playa"></a><br><sub>▶ Vuelo libre en la Playa</sub></td>
 </tr>
 </table>
 

@@ -24,9 +24,8 @@ atraso da queda sem pressão. Do centro em diante, a barriga faz de cada bomba u
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093558.png" alt="Tela da carreira"><br><sub>Tela da carreira</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093754.png" alt="Noite de Tempestade: escuridão e vento"><br><sub>Noite de Tempestade: escuridão e vento</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093826.png" alt="Base Lunar: gravidade baixa"><br><sub>Base Lunar: gravidade baixa</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221720.png" alt="Tela da carreira"><br><sub>Tela da carreira</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221655.png" alt="Noite de Tempestade: escuridão e vento"><br><sub>Noite de Tempestade: escuridão e vento</sub></td>
 </tr>
 </table>
 
@@ -45,8 +44,8 @@ roda.
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093615.png" alt="Apresentação do rival"><br><sub>Apresentação do rival</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093618.png" alt="Duelo contra o fantasma do rival"><br><sub>Duelo contra o fantasma do rival</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221732.png" alt="Apresentação do rival"><br><sub>Apresentação do rival</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221948.png" alt="Duelo contra o fantasma do rival"><br><sub>Duelo contra o fantasma do rival</sub></td>
 </tr>
 </table>
 
@@ -60,7 +59,7 @@ reconstrói o resto.
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093607.png" alt="Chave do Parque da Cidade"><br><sub>Chave do Parque da Cidade</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221726.png" alt="Chave do Parque da Cidade"><br><sub>Chave do Parque da Cidade</sub></td>
 </tr>
 </table>
 
@@ -81,12 +80,6 @@ As etapas abrem com 0, 60, 180, 400 e 700 de reputação; a Base Lunar também e
 convite: o título da Noite de Tempestade. Vencer o parque uma vez dá de 70 a 85 de
 reputação, o suficiente para o centro. Patentes: Filhote, Figurinha do Parque (50), Rebelde
 dos Telhados (150), Ás do Céu (350), Mestre Bombardeiro (700) e Lenda (1200).
-
-<table>
-<tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093853.png" alt="Carreira completa (patente Lenda)"><br><sub>Carreira completa (patente Lenda)</sub></td>
-</tr>
-</table>
 
 ## História como dados
 
@@ -109,22 +102,8 @@ Velho Gus, Don Pidgeone, Sandy Shades, Nightwing e Comandante Coo.
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093603.png" alt="Capítulo 1: O Rei do Chafariz"><br><sub>Capítulo 1: O Rei do Chafariz</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093658.png" alt="Capítulo 2: A Liga dos Telhados"><br><sub>Capítulo 2: A Liga dos Telhados</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093720.png" alt="Capítulo 3: Verão na Orla"><br><sub>Capítulo 3: Verão na Orla</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093743.png" alt="Capítulo 4: A Corrida da Meia-Noite"><br><sub>Capítulo 4: A Corrida da Meia-Noite</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093816.png" alt="Capítulo 5: A Gravidade é Opcional"><br><sub>Capítulo 5: A Gravidade é Opcional</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093655.png" alt="Campeão: Parque da Cidade"><br><sub>Campeão: Parque da Cidade</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093717.png" alt="Campeão: Centro da Cidade"><br><sub>Campeão: Centro da Cidade</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093739.png" alt="Campeão: Praia"><br><sub>Campeão: Praia</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093807.png" alt="Campeão: Noite de Tempestade"><br><sub>Campeão: Noite de Tempestade</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093846.png" alt="Campeão: Base Lunar"><br><sub>Campeão: Base Lunar</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221723.png" alt="Capítulo 1: O Rei do Chafariz"><br><sub>Capítulo 1: O Rei do Chafariz</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-222018.png" alt="Campeão: Parque da Cidade"><br><sub>Campeão: Parque da Cidade</sub></td>
 </tr>
 </table>
 
@@ -147,8 +126,8 @@ carreira nunca tira moedas nem itens: eles ficam num arquivo separado.
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093434.png" alt="Loja: óculos"><br><sub>Loja: óculos</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093450.png" alt="Loja: penas"><br><sub>Loja: penas</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221636.png" alt="Loja: óculos"><br><sub>Loja: óculos</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221624.png" alt="Loja: penas"><br><sub>Loja: penas</sub></td>
 </tr>
 </table>
 

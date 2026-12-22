@@ -65,7 +65,7 @@ Solving `d = v0 · t + a · t² / 2` for `t` gives `TimeToReach`, used to place 
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093523.png" alt="Countdown with the controls hint"><br><sub>Countdown with the controls hint</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221650.png" alt="Countdown with the controls hint"><br><sub>Countdown with the controls hint</sub></td>
 </tr>
 </table>
 
@@ -114,7 +114,7 @@ total score is **one point per meter** (20 units), plus bombs, plus 5 per crumb.
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093541.png" alt="New record and flight stats"><br><sub>New record and flight stats</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221707.png" alt="End of a flight and its stats"><br><sub>End of a flight and its stats</sub></td>
 </tr>
 </table>
 
@@ -133,7 +133,7 @@ toward targets at least 42 units tall. Nothing can jump through anything.
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093538.png" alt="Crash into a pillar"><br><sub>Crash into a pillar</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221704.png" alt="Crash into a pillar"><br><sub>Crash into a pillar</sub></td>
 </tr>
 </table>
 

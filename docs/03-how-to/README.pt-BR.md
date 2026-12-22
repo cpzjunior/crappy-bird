@@ -19,12 +19,6 @@ _menu = new Menu { Top = 300f, OnBack = () => Services.Scenes.Switch(back) }
     .Add(new ButtonItem(() => Text.Get("my.button"), DoSomething));
 ```
 
-<table>
-<tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093555.png" alt="Nome do seu pombo"><br><sub>Nome do seu pombo</sub></td>
-</tr>
-</table>
-
 ## Adicionar um texto traduzido
 
 1. Adicione a chave em **todos** os arquivos de `src/CrappyBird/Content/Lang/` (en, pt-BR,
@@ -51,7 +45,7 @@ Alfabetos além do Latin-1 (cirílico, japonês...) também precisam de novas en
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093414.png" alt="Opções"><br><sub>Opções</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221611.png" alt="Opções"><br><sub>Opções</sub></td>
 </tr>
 </table>
 
@@ -67,7 +61,7 @@ Alfabetos além do Latin-1 (cirílico, japonês...) também precisam de novas en
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093501.png" alt="Configuração do voo livre"><br><sub>Configuração do voo livre</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221645.png" alt="Configuração do voo livre"><br><sub>Configuração do voo livre</sub></td>
 </tr>
 </table>
 
@@ -170,8 +164,8 @@ codifica. Pontos importantes:
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093410.png" alt="Menu principal"><br><sub>Menu principal</sub></td>
-<td align="center"><a href="../media/videos/video-20261221-093905.mp4"><img src="../media/images/screenshot-20261221-093523.png" alt="Voo livre no Parque da Cidade"></a><br><sub>▶ Voo livre no Parque da Cidade</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221607.png" alt="Menu principal"><br><sub>Menu principal</sub></td>
+<td align="center"><a href="../media/videos/video-20261222-074624.mp4"><img src="../media/images/screenshot-20261222-074636.png" alt="Carreira: quartas do Parque da Cidade contra Mona Wing"></a><br><sub>▶ Carreira: quartas do Parque da Cidade contra Mona Wing</sub></td>
 </tr>
 </table>
 

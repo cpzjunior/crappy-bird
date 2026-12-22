@@ -12,4 +12,4 @@ Difficulty was validated by simulation (18 duels per stage and reference CPU: 6 
 
 Debug builds enable F9 (win) and F10 (lose) through the normal flight events (`Flight.ForceEnd`), so bracket, reputation, coins and trophy behave as in real flights; Release builds exclude them (`GameInfo.IsDebugBuild`). Reset career erases reputation, titles, chapters and the run while keeping the profile, coins and cosmetics.
 
-Illustrations in `docs/media/images/`: stages screenshot-20261221-093558.png, 093754, 093826; ghost duel 093615, 093618; bracket 093607; completed career 093853; chapters 093603, 093658, 093720, 093743, 093816 and champions 093655, 093717, 093739, 093807, 093846; shop 093434, 093450.
+Illustrations in `docs/media/images/`: career screen screenshot-20261221-221720.png; Stormy Night 221655; ghost duel 221732, 221948; bracket 221726; chapter 1 221723 and City Park champion 222018; shop 221636, 221624.

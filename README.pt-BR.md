@@ -39,21 +39,21 @@ construído assim.
 
 ## Screenshots
 
+> As capturas mostram o jogo em inglês; troque o idioma em **Opções**.
+
 <table>
 <tr>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093410.png" alt="Menu principal"><br><sub>Menu principal</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093538.png" alt="Batida num pilar"><br><sub>Batida num pilar</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093541.png" alt="Novo recorde e estatísticas do voo"><br><sub>Novo recorde e estatísticas do voo</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221607.png" alt="Menu principal"><br><sub>Menu principal</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221704.png" alt="Batida num pilar"><br><sub>Batida num pilar</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221707.png" alt="Fim do voo e estatísticas"><br><sub>Fim do voo e estatísticas</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093618.png" alt="Duelo contra o fantasma do rival"><br><sub>Duelo contra o fantasma do rival</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Noite de Tempestade: escuridão e vento"><br><sub>Noite de Tempestade: escuridão e vento</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093826.png" alt="Base Lunar: gravidade baixa"><br><sub>Base Lunar: gravidade baixa</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221948.png" alt="Duelo contra o fantasma do rival"><br><sub>Duelo contra o fantasma do rival</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221655.png" alt="Noite de Tempestade: escuridão e vento"><br><sub>Noite de Tempestade: escuridão e vento</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221636.png" alt="Loja: óculos"><br><sub>Loja: óculos</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093434.png" alt="Loja: óculos"><br><sub>Loja: óculos</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093558.png" alt="Tela da carreira"><br><sub>Tela da carreira</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093853.png" alt="Carreira completa (patente Lenda)"><br><sub>Carreira completa (patente Lenda)</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221720.png" alt="Tela da carreira"><br><sub>Tela da carreira</sub></td>
 </tr>
 </table>
 
@@ -65,9 +65,9 @@ Clique numa imagem para abrir o vídeo.
 
 <table>
 <tr>
-<td align="center"><a href="docs/media/videos/video-20261221-093905.mp4"><img src="docs/media/images/screenshot-20261221-093523.png" alt="Voo livre no Parque da Cidade"></a><br><sub>▶ Voo livre no Parque da Cidade</sub></td>
-<td align="center"><a href="docs/media/videos/video-20261221-093942.mp4"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Voo livre na Noite de Tempestade"></a><br><sub>▶ Voo livre na Noite de Tempestade</sub></td>
-<td align="center"><a href="docs/media/videos/video-20261221-094030.mp4"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Noite de Tempestade com gaviões"></a><br><sub>▶ Noite de Tempestade com gaviões</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261222-074624.mp4"><img src="docs/media/images/screenshot-20261222-074636.png" alt="Carreira: quartas do Parque da Cidade contra Mona Wing"></a><br><sub>▶ Carreira: quartas do Parque da Cidade contra Mona Wing</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261221-222207.mp4"><img src="docs/media/images/screenshot-20261221-221655.png" alt="Noite de Tempestade com gaviões"></a><br><sub>▶ Noite de Tempestade com gaviões</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261221-222248.mp4"><img src="docs/media/images/screenshot-20261221-222257.png" alt="Voo livre na Praia"></a><br><sub>▶ Voo livre na Praia</sub></td>
 </tr>
 </table>
 

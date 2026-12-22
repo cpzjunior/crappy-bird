@@ -19,12 +19,6 @@ _menu = new Menu { Top = 300f, OnBack = () => Services.Scenes.Switch(back) }
     .Add(new ButtonItem(() => Text.Get("my.button"), DoSomething));
 ```
 
-<table>
-<tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093555.png" alt="Nombre de tu paloma"><br><sub>Nombre de tu paloma</sub></td>
-</tr>
-</table>
-
 ## Añadir un texto traducido
 
 1. Añade la clave a **todos** los archivos de `src/CrappyBird/Content/Lang/` (en, pt-BR, es,
@@ -51,7 +45,7 @@ alfabetos más allá de Latin-1 (cirílico, japonés...) también necesitan nuev
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093414.png" alt="Opciones"><br><sub>Opciones</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221611.png" alt="Opciones"><br><sub>Opciones</sub></td>
 </tr>
 </table>
 
@@ -68,7 +62,7 @@ alfabetos más allá de Latin-1 (cirílico, japonés...) también necesitan nuev
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093501.png" alt="Ajustes del vuelo libre"><br><sub>Ajustes del vuelo libre</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221645.png" alt="Ajustes del vuelo libre"><br><sub>Ajustes del vuelo libre</sub></td>
 </tr>
 </table>
 
@@ -174,8 +168,8 @@ copia con `GetData` y escribe los píxeles en bruto en la entrada estándar de u
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093410.png" alt="Menú principal"><br><sub>Menú principal</sub></td>
-<td align="center"><a href="../media/videos/video-20261221-093905.mp4"><img src="../media/images/screenshot-20261221-093523.png" alt="Vuelo libre en el Parque de la ciudad"></a><br><sub>▶ Vuelo libre en el Parque de la ciudad</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221607.png" alt="Menú principal"><br><sub>Menú principal</sub></td>
+<td align="center"><a href="../media/videos/video-20261222-074624.mp4"><img src="../media/images/screenshot-20261222-074636.png" alt="Carrera: cuartos del Parque de la ciudad contra Mona Wing"></a><br><sub>▶ Carrera: cuartos del Parque de la ciudad contra Mona Wing</sub></td>
 </tr>
 </table>
 

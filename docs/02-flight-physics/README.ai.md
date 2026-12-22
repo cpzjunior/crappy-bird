@@ -12,4 +12,4 @@ Collisions: ground when the bird's circle touches Y 640; gates as circle against
 
 Events and reactions: `FlightStarted` (start signal), `BirdFlapped` (player flap sound), `BombDropped` and `BellyEmpty` (whistle, buzz and blinking belly), `TargetHit` (splat, floating "+points GRADE xN", score pulse), `BombMissed` (ground splat, "Combo lost"), `CrumbEaten` (blip, "+5 +1 bomb"), `BirdCrashed` (crash noise, shake, cause; spectate the rival in duels), `FlightOver` (coins and records saved, result scene). Darkness is drawn as horizontal bands around a circle of light because SpriteBatch has no masks.
 
-Illustrations in `docs/media/images/`: screenshot-20261221-093523.png (countdown with controls hint), 093541 (new record with hit and combo stats), 093538 (crash into a pillar).
+Illustrations in `docs/media/images/`: screenshot-20261221-221650.png (countdown with controls hint), 221707 (end of flight with hit and combo stats), 221704 (crash into a pillar).

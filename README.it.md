@@ -40,23 +40,21 @@ costruito così.
 
 ## Screenshot
 
-> Le catture mostrano il gioco in portoghese; cambia la lingua in **Opzioni**.
+> Le catture mostrano il gioco in inglese; cambia la lingua in **Opzioni**.
 
 <table>
 <tr>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093410.png" alt="Menu principale"><br><sub>Menu principale</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093538.png" alt="Schianto contro un pilastro"><br><sub>Schianto contro un pilastro</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093541.png" alt="Nuovo record e statistiche del volo"><br><sub>Nuovo record e statistiche del volo</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221607.png" alt="Menu principale"><br><sub>Menu principale</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221704.png" alt="Schianto contro un pilastro"><br><sub>Schianto contro un pilastro</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221707.png" alt="Fine del volo e statistiche"><br><sub>Fine del volo e statistiche</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093618.png" alt="Duello contro il fantasma del rivale"><br><sub>Duello contro il fantasma del rivale</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Notte di tempesta: buio e vento"><br><sub>Notte di tempesta: buio e vento</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093826.png" alt="Base lunare: gravità bassa"><br><sub>Base lunare: gravità bassa</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221948.png" alt="Duello contro il fantasma del rivale"><br><sub>Duello contro il fantasma del rivale</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221655.png" alt="Notte di tempesta: buio e vento"><br><sub>Notte di tempesta: buio e vento</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221636.png" alt="Negozio: occhiali"><br><sub>Negozio: occhiali</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093434.png" alt="Negozio: occhiali"><br><sub>Negozio: occhiali</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093558.png" alt="Schermata della carriera"><br><sub>Schermata della carriera</sub></td>
-<td align="center"><img src="docs/media/images/screenshot-20261221-093853.png" alt="Carriera completata (grado Leggenda)"><br><sub>Carriera completata (grado Leggenda)</sub></td>
+<td align="center"><img src="docs/media/images/screenshot-20261221-221720.png" alt="Schermata della carriera"><br><sub>Schermata della carriera</sub></td>
 </tr>
 </table>
 
@@ -68,9 +66,9 @@ Clicca su un'immagine per aprire il video.
 
 <table>
 <tr>
-<td align="center"><a href="docs/media/videos/video-20261221-093905.mp4"><img src="docs/media/images/screenshot-20261221-093523.png" alt="Volo libero nel Parco cittadino"></a><br><sub>▶ Volo libero nel Parco cittadino</sub></td>
-<td align="center"><a href="docs/media/videos/video-20261221-093942.mp4"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Volo libero nella Notte di tempesta"></a><br><sub>▶ Volo libero nella Notte di tempesta</sub></td>
-<td align="center"><a href="docs/media/videos/video-20261221-094030.mp4"><img src="docs/media/images/screenshot-20261221-093754.png" alt="Notte di tempesta con falchi"></a><br><sub>▶ Notte di tempesta con falchi</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261222-074624.mp4"><img src="docs/media/images/screenshot-20261222-074636.png" alt="Carriera: quarti del Parco cittadino contro Mona Wing"></a><br><sub>▶ Carriera: quarti del Parco cittadino contro Mona Wing</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261221-222207.mp4"><img src="docs/media/images/screenshot-20261221-221655.png" alt="Notte di tempesta con falchi"></a><br><sub>▶ Notte di tempesta con falchi</sub></td>
+<td align="center"><a href="docs/media/videos/video-20261221-222248.mp4"><img src="docs/media/images/screenshot-20261221-222257.png" alt="Volo libero in spiaggia"></a><br><sub>▶ Volo libero in spiaggia</sub></td>
 </tr>
 </table>
 

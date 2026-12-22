@@ -26,9 +26,8 @@ bomba en una decisión.
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093558.png" alt="Pantalla de la carrera"><br><sub>Pantalla de la carrera</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093754.png" alt="Noche de tormenta: oscuridad y viento"><br><sub>Noche de tormenta: oscuridad y viento</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093826.png" alt="Base lunar: gravedad baja"><br><sub>Base lunar: gravedad baja</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221720.png" alt="Pantalla de la carrera"><br><sub>Pantalla de la carrera</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221655.png" alt="Noche de tormenta: oscuridad y viento"><br><sub>Noche de tormenta: oscuridad y viento</sub></td>
 </tr>
 </table>
 
@@ -46,8 +45,8 @@ resultado es el mismo de las dos maneras: a la simulación no le importa lo ráp
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093615.png" alt="Presentación del rival"><br><sub>Presentación del rival</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093618.png" alt="Duelo contra el fantasma del rival"><br><sub>Duelo contra el fantasma del rival</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221732.png" alt="Presentación del rival"><br><sub>Presentación del rival</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221948.png" alt="Duelo contra el fantasma del rival"><br><sub>Duelo contra el fantasma del rival</sub></td>
 </tr>
 </table>
 
@@ -61,7 +60,7 @@ y `Bracket.Restore` reconstruye el resto.
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093607.png" alt="Cuadro del Parque de la ciudad"><br><sub>Cuadro del Parque de la ciudad</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221726.png" alt="Cuadro del Parque de la ciudad"><br><sub>Cuadro del Parque de la ciudad</sub></td>
 </tr>
 </table>
 
@@ -82,12 +81,6 @@ Las etapas se abren con 0, 60, 180, 400 y 700 de reputación; la Base lunar tamb
 invitación: el título de la Noche de tormenta. Ganar el parque una vez da de 70 a 85 de
 reputación, suficiente para el centro. Rangos: Polluelo, Habitual del parque (50), Rebelde de
 los tejados (150), As del cielo (350), Maestro bombardero (700) y Leyenda (1200).
-
-<table>
-<tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093853.png" alt="Carrera completa (rango Leyenda)"><br><sub>Carrera completa (rango Leyenda)</sub></td>
-</tr>
-</table>
 
 ## La historia como datos
 
@@ -110,22 +103,8 @@ Gus, Don Pidgeone, Sandy Shades, Nightwing y el Comandante Coo.
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093603.png" alt="Capítulo 1: El rey de la fuente"><br><sub>Capítulo 1: El rey de la fuente</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093658.png" alt="Capítulo 2: La Liga de los Tejados"><br><sub>Capítulo 2: La Liga de los Tejados</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093720.png" alt="Capítulo 3: Verano en el paseo"><br><sub>Capítulo 3: Verano en el paseo</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093743.png" alt="Capítulo 4: La Carrera de Medianoche"><br><sub>Capítulo 4: La Carrera de Medianoche</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093816.png" alt="Capítulo 5: La gravedad es opcional"><br><sub>Capítulo 5: La gravedad es opcional</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093655.png" alt="Campeón: Parque de la ciudad"><br><sub>Campeón: Parque de la ciudad</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093717.png" alt="Campeón: Centro de la ciudad"><br><sub>Campeón: Centro de la ciudad</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093739.png" alt="Campeón: Playa"><br><sub>Campeón: Playa</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093807.png" alt="Campeón: Noche de tormenta"><br><sub>Campeón: Noche de tormenta</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093846.png" alt="Campeón: Base lunar"><br><sub>Campeón: Base lunar</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221723.png" alt="Capítulo 1: El rey de la fuente"><br><sub>Capítulo 1: El rey de la fuente</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-222018.png" alt="Campeón: Parque de la ciudad"><br><sub>Campeón: Parque de la ciudad</sub></td>
 </tr>
 </table>
 
@@ -148,8 +127,8 @@ carrera nunca quita monedas ni objetos: se guardan en un archivo aparte.
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093434.png" alt="Tienda: gafas"><br><sub>Tienda: gafas</sub></td>
-<td align="center"><img src="../media/images/screenshot-20261221-093450.png" alt="Tienda: plumas"><br><sub>Tienda: plumas</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221636.png" alt="Tienda: gafas"><br><sub>Tienda: gafas</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221624.png" alt="Tienda: plumas"><br><sub>Tienda: plumas</sub></td>
 </tr>
 </table>
 

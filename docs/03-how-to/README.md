@@ -19,12 +19,6 @@ _menu = new Menu { Top = 300f, OnBack = () => Services.Scenes.Switch(back) }
     .Add(new ButtonItem(() => Text.Get("my.button"), DoSomething));
 ```
 
-<table>
-<tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093555.png" alt="Naming your pigeon"><br><sub>Naming your pigeon</sub></td>
-</tr>
-</table>
-
 ## Add a translated text
 
 1. Add the key to **every** file in `src/CrappyBird/Content/Lang/` (en, pt-BR, es, it, de).
@@ -50,7 +44,7 @@ new `CharacterRegion` entries in the `.spritefont` files and a font that covers 
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093414.png" alt="Options"><br><sub>Options</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221611.png" alt="Options"><br><sub>Options</sub></td>
 </tr>
 </table>
 
@@ -67,7 +61,7 @@ new `CharacterRegion` entries in the `.spritefont` files and a font that covers 
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093501.png" alt="Free flight settings"><br><sub>Free flight settings</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221645.png" alt="Free flight settings"><br><sub>Free flight settings</sub></td>
 </tr>
 </table>
 
@@ -168,8 +162,8 @@ process, which encodes them. Things to know:
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093410.png" alt="Main menu"><br><sub>Main menu</sub></td>
-<td align="center"><a href="../media/videos/video-20261221-093905.mp4"><img src="../media/images/screenshot-20261221-093523.png" alt="Free flight in the City Park"></a><br><sub>▶ Free flight in the City Park</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221607.png" alt="Main menu"><br><sub>Main menu</sub></td>
+<td align="center"><a href="../media/videos/video-20261222-074624.mp4"><img src="../media/images/screenshot-20261222-074636.png" alt="Career: City Park quarterfinal against Mona Wing"></a><br><sub>▶ Career: City Park quarterfinal against Mona Wing</sub></td>
 </tr>
 </table>
 

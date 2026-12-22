@@ -68,7 +68,7 @@ pájaros a una puerta: `v = √(v0² + 2 · a · d)` (`SpeedAtDistance`). Despej
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093523.png" alt="Cuenta atrás con la ayuda de controles"><br><sub>Cuenta atrás con la ayuda de controles</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221650.png" alt="Cuenta atrás con la ayuda de controles"><br><sub>Cuenta atrás con la ayuda de controles</sub></td>
 </tr>
 </table>
 
@@ -121,7 +121,7 @@ miga.
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093541.png" alt="Nuevo récord y estadísticas del vuelo"><br><sub>Nuevo récord y estadísticas del vuelo</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221707.png" alt="Fin del vuelo y estadísticas"><br><sub>Fin del vuelo y estadísticas</sub></td>
 </tr>
 </table>
 
@@ -140,7 +140,7 @@ unidades por paso hacia blancos de al menos 42 unidades de alto. Nada puede atra
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093538.png" alt="Choque contra un pilar"><br><sub>Choque contra un pilar</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221704.png" alt="Choque contra un pilar"><br><sub>Choque contra un pilar</sub></td>
 </tr>
 </table>
 

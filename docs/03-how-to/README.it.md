@@ -19,12 +19,6 @@ _menu = new Menu { Top = 300f, OnBack = () => Services.Scenes.Switch(back) }
     .Add(new ButtonItem(() => Text.Get("my.button"), DoSomething));
 ```
 
-<table>
-<tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093555.png" alt="Nome del tuo piccione"><br><sub>Nome del tuo piccione</sub></td>
-</tr>
-</table>
-
 ## Aggiungere un testo tradotto
 
 1. Aggiungi la chiave a **tutti** i file di `src/CrappyBird/Content/Lang/` (en, pt-BR, es, it,
@@ -51,7 +45,7 @@ alfabeti oltre Latin-1 (cirillico, giapponese...) richiedono anche nuove voci
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093414.png" alt="Opzioni"><br><sub>Opzioni</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221611.png" alt="Opzioni"><br><sub>Opzioni</sub></td>
 </tr>
 </table>
 
@@ -68,7 +62,7 @@ alfabeti oltre Latin-1 (cirillico, giapponese...) richiedono anche nuove voci
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093501.png" alt="Impostazioni del volo libero"><br><sub>Impostazioni del volo libero</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221645.png" alt="Impostazioni del volo libero"><br><sub>Impostazioni del volo libero</sub></td>
 </tr>
 </table>
 
@@ -174,8 +168,8 @@ che li codifica. Da sapere:
 
 <table>
 <tr>
-<td align="center"><img src="../media/images/screenshot-20261221-093410.png" alt="Menu principale"><br><sub>Menu principale</sub></td>
-<td align="center"><a href="../media/videos/video-20261221-093905.mp4"><img src="../media/images/screenshot-20261221-093523.png" alt="Volo libero nel Parco cittadino"></a><br><sub>▶ Volo libero nel Parco cittadino</sub></td>
+<td align="center"><img src="../media/images/screenshot-20261221-221607.png" alt="Menu principale"><br><sub>Menu principale</sub></td>
+<td align="center"><a href="../media/videos/video-20261222-074624.mp4"><img src="../media/images/screenshot-20261222-074636.png" alt="Carriera: quarti del Parco cittadino contro Mona Wing"></a><br><sub>▶ Carriera: quarti del Parco cittadino contro Mona Wing</sub></td>
 </tr>
 </table>
 
