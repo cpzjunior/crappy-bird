@@ -127,7 +127,7 @@ referencia anulables y **documentación XML obligatoria** en cada miembro públi
 
 ## Release
 
-`scripts/publish.ps1` ejecuta las pruebas y genera un zip autocontenido por sistema en
+`scripts/publish.ps1` ejecuta las pruebas y genera un paquete autocontenido por sistema en
 `artifacts/release/<versión>/` ([detalles](docs/03-how-to/README.es.md#publicar-una-release)).
 
 ## Contribuir y licencia

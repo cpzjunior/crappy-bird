@@ -169,15 +169,24 @@ process, which encodes them. Things to know:
 
 ## Publish a release
 
-1. Keep `<Version>` in `CrappyBird.csproj` and `GameInfo.Version` equal (the script fails
-   otherwise).
-2. From the repository root, run `./scripts/publish.ps1` (PowerShell 7). It runs the tests,
-   publishes self-contained Release builds (default `win-x64` and `linux-x64`, others with
-   `-Runtimes`), adds README.md and LICENSE, removes `.pdb` and XML files and writes
-   `artifacts/release/<version>/CrappyBird-<version>-<runtime>.zip` with SHA-256 hashes.
-3. Tag `<version>` (for example `1.1.0`, without a "v") and attach the zips to a GitHub release.
+`scripts/publish.ps1` builds the packages players download. It runs on PowerShell 7.4+
+(Windows, Linux or macOS):
 
-Release builds never contain the F9/F10 debug keys. Zips made on Windows lose the Unix
-execute bit: Linux and macOS players run `chmod +x CrappyBird` once.
+1. Change the version in **two** places: `<Version>` in `CrappyBird.csproj` and
+   `GameInfo.Version` (shown on the menu). The script stops if they disagree.
+2. Run `./scripts/publish.ps1` from the repository root. It runs the tests, publishes a
+   self-contained Release build per system (players do not need .NET) and packs each one into
+   `artifacts/release/<version>/`.
+3. Create the `v<version>` tag (for example `v1.2.0`) on GitHub and attach the packages to the release.
+
+The default is every desktop system MonoGame supports: Windows, Linux and macOS, each for x64
+and ARM64. Choose fewer with `-Runtimes win-x64, linux-x64`. Release builds do not include the
+debug keys (F9/F10). Windows packages are `.zip`; Linux and macOS ones are `.tar.gz`, which
+keeps the permission to run the game. The macOS build is not notarized by Apple, so on the
+first launch the player has to allow it in the system's privacy and security settings.
+
+The script comes from the skill and finds the project, the name and the version by itself. Its
+`-Web` and `-Android` switches need a project for that platform, which this game does not have
+yet.
 
 Next: [4. Career and shop](../04-career-and-shop/README.md)

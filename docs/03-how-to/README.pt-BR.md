@@ -171,15 +171,24 @@ codifica. Pontos importantes:
 
 ## Publicar uma release
 
-1. Mantenha `<Version>` no `CrappyBird.csproj` e `GameInfo.Version` iguais (senão o script
-   falha).
-2. Na raiz do repositório, rode `./scripts/publish.ps1` (PowerShell 7). Ele roda os testes,
-   publica builds Release autocontidos (padrão `win-x64` e `linux-x64`, outros com
-   `-Runtimes`), adiciona README.md e LICENSE, remove os arquivos `.pdb` e XML e grava
-   `artifacts/release/<versão>/CrappyBird-<versão>-<runtime>.zip` com hashes SHA-256.
-3. Crie a tag `<versão>` (por exemplo `1.1.0`, sem "v") e anexe os zips a uma release do GitHub.
+`scripts/publish.ps1` gera os pacotes que os jogadores baixam. Ele roda no PowerShell 7.4+
+(Windows, Linux ou macOS):
 
-Builds Release nunca contêm as teclas de debug F9/F10. Zips feitos no Windows perdem o bit
-de execução do Unix: jogadores de Linux e macOS rodam `chmod +x CrappyBird` uma vez.
+1. Mude a versão em **dois** lugares: `<Version>` no `CrappyBird.csproj` e
+   `GameInfo.Version` (mostrada no menu). O script para se os dois não baterem.
+2. Rode `./scripts/publish.ps1` na raiz do repositório. Ele roda os testes, publica um build
+   Release autocontido por sistema (o jogador não precisa do .NET) e empacota cada um em
+   `artifacts/release/<versão>/`.
+3. Crie a tag `v<versão>` (por exemplo `v1.2.0`) no GitHub e anexe os pacotes na release.
+
+O padrão são todos os sistemas desktop que o MonoGame suporta: Windows, Linux e macOS, cada um
+em x64 e ARM64. Escolha menos com `-Runtimes win-x64, linux-x64`. Builds Release não têm as
+teclas de debug (F9/F10). Os pacotes de Windows são `.zip`; os de Linux e macOS são `.tar.gz`,
+que guarda a permissão de executar o jogo. O build de macOS não é notarizado pela Apple, então
+na primeira abertura o jogador precisa autorizá-lo nos ajustes de privacidade e segurança do
+sistema.
+
+O script vem da skill e encontra sozinho o projeto, o nome e a versão. As opções `-Web` e
+`-Android` exigem um projeto para a plataforma, que este jogo ainda não tem.
 
 Próximo: [4. Carreira e loja](../04-career-and-shop/README.pt-BR.md)

@@ -175,16 +175,25 @@ che li codifica. Da sapere:
 
 ## Pubblicare una release
 
-1. Mantieni uguali `<Version>` in `CrappyBird.csproj` e `GameInfo.Version` (altrimenti lo
-   script fallisce).
-2. Dalla radice del repository, esegui `./scripts/publish.ps1` (PowerShell 7). Esegue i test,
-   pubblica build Release autonome (predefinite `win-x64` e `linux-x64`, altre con
-   `-Runtimes`), aggiunge README.md e LICENSE, rimuove i file `.pdb` e XML e scrive
-   `artifacts/release/<versione>/CrappyBird-<versione>-<runtime>.zip` con gli hash SHA-256.
-3. Crea il tag `<versione>` (per esempio `1.1.0`, senza "v") e allega gli zip a una release di GitHub.
+`scripts/publish.ps1` crea i pacchetti che i giocatori scaricano. Funziona con PowerShell 7.4+
+(Windows, Linux o macOS):
 
-Le build Release non contengono mai i tasti di debug F9/F10. Gli zip creati su Windows
-perdono il bit di esecuzione Unix: i giocatori Linux e macOS eseguono `chmod +x CrappyBird`
-una volta.
+1. Cambia la versione in **due** punti: `<Version>` in `CrappyBird.csproj` e
+   `GameInfo.Version` (mostrata nel menu). Lo script si ferma se non coincidono.
+2. Esegui `./scripts/publish.ps1` dalla radice del repository. Esegue i test, pubblica una
+   build Release autonoma per ogni sistema (il giocatore non ha bisogno di .NET) e crea
+   un pacchetto per ciascuna in `artifacts/release/<versione>/`.
+3. Crea il tag `v<versione>` (per esempio `v1.2.0`) su GitHub e allega i pacchetti alla release.
+
+Per impostazione predefinita si pubblicano tutti i sistemi desktop supportati da MonoGame:
+Windows, Linux e macOS, ciascuno in x64 e ARM64. Scegline meno con
+`-Runtimes win-x64, linux-x64`. Le build Release non includono i tasti di debug (F9/F10). I
+pacchetti per Windows sono `.zip`; quelli per Linux e macOS sono `.tar.gz`, che conserva il
+permesso di eseguire il gioco. La build per macOS non è autenticata da Apple, quindi al primo
+avvio il giocatore deve autorizzarla nelle impostazioni di privacy e sicurezza del sistema.
+
+Lo script viene dalla skill e trova da solo il progetto, il nome e la versione. Le opzioni
+`-Web` e `-Android` richiedono un progetto per quella piattaforma, che questo gioco non ha
+ancora.
 
 Avanti: [4. Carriera e negozio](../04-career-and-shop/README.it.md)

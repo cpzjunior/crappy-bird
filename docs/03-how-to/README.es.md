@@ -175,16 +175,25 @@ copia con `GetData` y escribe los píxeles en bruto en la entrada estándar de u
 
 ## Publicar una release
 
-1. Mantén iguales `<Version>` en `CrappyBird.csproj` y `GameInfo.Version` (si no, el script
-   falla).
-2. Desde la raíz del repositorio, ejecuta `./scripts/publish.ps1` (PowerShell 7). Ejecuta las
-   pruebas, publica builds Release autocontenidos (por defecto `win-x64` y `linux-x64`, otros
-   con `-Runtimes`), añade README.md y LICENSE, quita los archivos `.pdb` y XML y escribe
-   `artifacts/release/<versión>/CrappyBird-<versión>-<runtime>.zip` con hashes SHA-256.
-3. Crea la etiqueta `<versión>` (por ejemplo `1.1.0`, sin "v") y adjunta los zips a una release de GitHub.
+`scripts/publish.ps1` genera los paquetes que descargan los jugadores. Funciona con
+PowerShell 7.4+ (Windows, Linux o macOS):
 
-Los builds Release nunca contienen las teclas de depuración F9/F10. Los zips hechos en
-Windows pierden el bit de ejecución de Unix: los jugadores de Linux y macOS ejecutan
-`chmod +x CrappyBird` una vez.
+1. Cambia la versión en **dos** lugares: `<Version>` en `CrappyBird.csproj` y
+   `GameInfo.Version` (visible en el menú). El script se detiene si no coinciden.
+2. Ejecuta `./scripts/publish.ps1` en la raíz del repositorio. Ejecuta las pruebas, publica un
+   build Release autocontenido por sistema (el jugador no necesita .NET) y empaqueta cada uno en
+   `artifacts/release/<versión>/`.
+3. Crea la etiqueta `v<versión>` (por ejemplo `v1.2.0`) en GitHub y adjunta los paquetes a la release.
+
+Por defecto se publican todos los sistemas de escritorio que admite MonoGame: Windows, Linux y
+macOS, cada uno en x64 y ARM64. Elige menos con `-Runtimes win-x64, linux-x64`. Los builds
+Release no incluyen las teclas de debug (F9/F10). Los paquetes de Windows son `.zip`; los de
+Linux y macOS son `.tar.gz`, que conserva el permiso para ejecutar el juego. El build de macOS
+no está notarizado por Apple, así que la primera vez el jugador debe autorizarlo en los
+ajustes de privacidad y seguridad del sistema.
+
+El script viene de la skill y encuentra solo el proyecto, el nombre y la versión. Las opciones
+`-Web` y `-Android` necesitan un proyecto para esa plataforma, que este juego todavía no
+tiene.
 
 Siguiente: [4. Carrera y tienda](../04-career-and-shop/README.es.md)

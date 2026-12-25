@@ -126,7 +126,7 @@ nullable e **documentazione XML obbligatoria** per ogni membro pubblico.
 
 ## Release
 
-`scripts/publish.ps1` esegue i test e crea uno zip autonomo per sistema in
+`scripts/publish.ps1` esegue i test e crea un pacchetto autonomo per sistema in
 `artifacts/release/<versione>/` ([dettagli](docs/03-how-to/README.it.md#pubblicare-una-release)).
 
 ## Contribuire e licenza
