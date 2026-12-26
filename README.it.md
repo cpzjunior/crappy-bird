@@ -74,8 +74,16 @@ Clicca su un'immagine per aprire il video.
 
 ## Requisiti
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download)
-- Windows, Linux o macOS (MonoGame DesktopGL)
+Il gioco desktop richiede solo il [.NET 10 SDK](https://dotnet.microsoft.com/download). Le altre
+versioni sono facoltative:
+
+| Versione | Progetto | MonoGame | Cosa installare oltre a .NET |
+|---|---|---|---|
+| Desktop (Windows, Linux, macOS) | `src/CrappyBird` | DesktopGL 3.8.6.1 | Niente |
+| Browser | `src/CrappyBird.Web` | WebGL2 3.8.7-preview.1 (un'anteprima) | Workload `wasm-tools` |
+| Android 9 o successivo | `src/CrappyBird.Android` | Android 3.8.6.1 | Workload `android`, Android SDK e un JDK |
+
+I comandi sono in [Generare le versioni browser e Android](docs/03-how-to/README.it.md#generare-le-versioni-browser-e-android).
 
 ## Avvio
 
@@ -89,15 +97,15 @@ La prima compilazione ripristina gli strumenti di contenuto di MonoGame
 
 ## Come si gioca
 
-| | Tastiera | Mouse | Controller |
-|---|---|---|---|
-| Sbattere le ali | Spazio, W o Su | Clic sinistro | A o RB |
-| Sganciare una bomba | S, Giù o P | Clic destro | X, B o RT |
-| Menu | Frecce, Invio, Esc | Passaggio, clic, rotella | Croce direzionale, A, B |
-| Pausa | Esc | — | Start |
-| Schermo intero | F11 o Alt+Invio | — | — |
-| Screenshot | F2 | — | — |
-| Registrare un video (serve ffmpeg) | F3 | — | — |
+| | Tastiera | Mouse | Controller | Tocco |
+|---|---|---|---|---|
+| Sbattere le ali | Spazio, W o Su | Clic sinistro | A o RB | Tocca ovunque |
+| Sganciare una bomba | S, Giù o P | Clic destro | X, B o RT | Pulsante rotondo a sinistra |
+| Menu | Frecce, Invio, Esc | Passaggio, clic, rotella | Croce direzionale, A, B | Pulsanti sullo schermo, o due tocchi sulla riga |
+| Pausa | Esc | — | Start | Pulsante a sinistra |
+| Schermo intero | F11 o Alt+Invio | — | — | — |
+| Screenshot | F2 | — | — | — |
+| Registrare un video (serve ffmpeg) | F3 | — | — | — |
 
 La tastiera è il comando predefinito; cambialo in **Opzioni**. Continua a sbattere le ali per
 restare in aria e attraversa i passaggi; toccare un pilastro, il suolo o un falco chiude il

@@ -27,6 +27,9 @@ public sealed class FlightScene : Scene
     private const float RivalAlpha = 0.55f;
     private const float NameTagSeconds = 4f;
 
+    /// <summary>After a crash, taps are ignored this long: they were meant as flaps, not as "skip".</summary>
+    private const float IgnoreTapsSeconds = 1f;
+
     private readonly FlightSetup _setup;
     private readonly EventBus _events = new();
     private readonly Flight _flight;
@@ -42,6 +45,7 @@ public sealed class FlightScene : Scene
     private bool _paused;
     private float _time;
     private float _overElapsed;
+    private float _spectatingSeconds;
     private int _lastCountdownBeep = -1;
     private FlightReward? _reward;
 
@@ -136,12 +140,13 @@ public sealed class FlightScene : Scene
             return;
         }
 
-        if (Input.Pause && _flight.Phase != FlightPhase.Over)
+        if (Input.Pause || PauseButtonTapped())
         {
-            _paused = true;
-            _pauseMenu.Select(0);
-            Services.Audio.Play(SoundCue.MenuBack);
-            return;
+            Pause();
+            if (_paused)
+            {
+                return;
+            }
         }
 
         if (GameInfo.IsDebugBuild && _flight.Phase != FlightPhase.Over && (Input.DebugForceWin || Input.DebugForceLoss))
@@ -149,9 +154,14 @@ public sealed class FlightScene : Scene
             _flight.ForceEnd(Input.DebugForceWin);
         }
 
-        if (Spectating && (Input.Confirm || Input.LeftClicked))
+        if (Spectating)
         {
-            SkipToEnd();
+            _spectatingSeconds += dt;
+            var tapsCount = !Input.UsingTouch || _spectatingSeconds > IgnoreTapsSeconds;
+            if (Input.Confirm || (Input.LeftClicked && tapsCount))
+            {
+                SkipToEnd();
+            }
         }
 
         // After a crash in a duel, the rest of the race runs faster: nobody wants to wait.
@@ -244,6 +254,7 @@ public sealed class FlightScene : Scene
         }
 
         _hud.Draw(renderer, _flight, Spectating);
+        DrawTouchControls(renderer);
 
         if (GameInfo.IsDebugBuild)
         {
@@ -255,6 +266,66 @@ public sealed class FlightScene : Scene
             ScreenDrawing.Dim(renderer);
             renderer.DrawText(renderer.TitleFont, Text.Get("pause.title"), new Vector2(640f, 180f), renderer.Theme.Text, TextAlign.Center, 0.8f);
             _pauseMenu.Draw(renderer);
+        }
+    }
+
+    /// <summary>Opens the pause menu, unless the flight is over or already paused.</summary>
+    public void Pause()
+    {
+        if (_paused || _flight.Phase == FlightPhase.Over)
+        {
+            return;
+        }
+
+        _paused = true;
+        _pauseMenu.Select(0);
+        Services.Audio.Play(SoundCue.MenuBack);
+    }
+
+    /// <summary>True on the frame a finger taps the pause button.</summary>
+    private bool PauseButtonTapped()
+    {
+        foreach (var touch in Input.Touches)
+        {
+            if (touch.Started && TouchLayout.IsOnPause(touch.Position))
+            {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    /// <summary>The pause button and, when the fingers fly the bird, the bomb button.</summary>
+    private void DrawTouchControls(Renderer renderer)
+    {
+        var touchFlies = Services.Settings.Control == ControlScheme.Touch;
+        if ((!touchFlies && !Input.UsingTouch) || _flight.Phase == FlightPhase.Over)
+        {
+            return;
+        }
+
+        var theme = renderer.Theme;
+        renderer.FillCircle(TouchLayout.Pause, TouchLayout.PauseRadius, theme.Panel * 0.7f);
+        renderer.FillRect(TouchLayout.Pause.X - 9f, TouchLayout.Pause.Y - 10f, 6f, 20f, theme.Text);
+        renderer.FillRect(TouchLayout.Pause.X + 3f, TouchLayout.Pause.Y - 10f, 6f, 20f, theme.Text);
+
+        var player = _flight.Player;
+        if (!touchFlies || !player.IsFlying)
+        {
+            return;
+        }
+
+        // Translucent, as the city goes on behind it; fainter with nothing to drop.
+        var loaded = _flight.Rules.UnlimitedAmmo || player.Ammo > 0;
+        renderer.FillCircle(TouchLayout.Bomb, TouchLayout.BombRadius, Color.White * (loaded ? 0.35f : 0.12f));
+        renderer.FillCircle(TouchLayout.Bomb, TouchLayout.BombRadius - 5f, Color.Black * (loaded ? 0.4f : 0.2f));
+
+        // A drop, much larger than the real bombs, in the color of the player's own.
+        var color = BirdArt.BombColors(Services.PlayerLook.Bomb, _time).Main * (loaded ? 1f : 0.35f);
+        for (var i = 0; i < 4; i++)
+        {
+            renderer.FillCircle(TouchLayout.Bomb + new Vector2(0f, 10f - i * 11f), 22f - i * 5.5f, color);
         }
     }
 

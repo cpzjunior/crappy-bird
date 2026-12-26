@@ -15,6 +15,7 @@ public static class BirdControllerFactory
     {
         ControlScheme.Mouse => new MouseBirdController(input),
         ControlScheme.Gamepad => new GamePadBirdController(input),
+        ControlScheme.Touch => new TouchBirdController(input),
         _ => new KeyboardBirdController(input),
     };
 }
@@ -73,4 +74,20 @@ public sealed class GamePadBirdController : IBirdController
     public BirdCommand GetCommand(IFlightView flight, int flyerIndex, float deltaSeconds) => new(
         _input.Pressed(Buttons.A) || _input.Pressed(Buttons.RightShoulder),
         _input.Pressed(Buttons.X) || _input.Pressed(Buttons.B) || _input.RightTriggerPulled);
+}
+
+/// <summary>A tap flaps; the bomb has its own button (see <see cref="TouchBird"/>).</summary>
+public sealed class TouchBirdController : IBirdController
+{
+    private readonly InputState _input;
+
+    /// <summary>Creates the controller.</summary>
+    /// <param name="input">Shared input snapshot.</param>
+    public TouchBirdController(InputState input)
+    {
+        _input = input;
+    }
+
+    /// <inheritdoc />
+    public BirdCommand GetCommand(IFlightView flight, int flyerIndex, float deltaSeconds) => TouchBird.Read(_input.Touches);
 }

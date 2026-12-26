@@ -81,7 +81,7 @@ public sealed class FreeFlightScene : Scene
             : Text.Get("free.help");
         renderer.DrawWrapped(renderer.UiFont, help, 640f, 580f, 1160f, renderer.Theme.TextDim, 0.7f);
 
-        ScreenDrawing.DrawFooter(renderer, Text.Get("menu.hint"));
+        ScreenDrawing.DrawFooter(renderer, Services.Hint("menu.hint"));
     }
 
     /// <summary>Shortcut for a choice row that saves the settings after every change.</summary>

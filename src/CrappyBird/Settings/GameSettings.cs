@@ -15,6 +15,9 @@ public enum ControlScheme
 
     /// <summary>A or RB to flap; X, B or RT to drop a bomb.</summary>
     Gamepad,
+
+    /// <summary>A tap anywhere flaps; the bomb is a button on the screen.</summary>
+    Touch,
 }
 
 /// <summary>Colors of the menus and texts. The actual colors live in <c>Rendering/Themes.cs</c>.</summary>

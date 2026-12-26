@@ -62,11 +62,27 @@ Perché è importante:
 | `Scenes/Career/` | Centro della carriera, capitoli, faccia a faccia, tabellone, trofeo, profilo | Applicazione |
 | `UI/` | Il widget `Menu` usato da tutte le schermate | Componenti di UI |
 | `Rendering/` | Primitive di disegno e testo, temi, la telecamera, la grafica del piccione e del mondo | Infrastruttura (output) |
-| `Input/` | Tastiera, mouse, controller e testo digitato | Infrastruttura (input) |
+| `Input/` | Tastiera, mouse, controller, tocco e testo digitato | Infrastruttura (input) |
+| `Platform/` | Ciò che cambia tra desktop, browser e Android | Adattatori (porte) |
 | `Audio/`, `Audio/Music/` | Effetti sonori e musica sintetizzati nel codice | Infrastruttura |
 | `Localization/` | Traduzioni caricate da `Content/Lang/*.json` | Infrastruttura |
 | `Settings/` | Preferenze e salvataggi in JSON | Infrastruttura (persistenza) |
 | `CrappyBirdGame.cs` | Crea e collega tutto | Composition root (il `Program.cs` di un'API) |
+## Un gioco, più piattaforme
+
+`Platform/IGamePlatform.cs` elenca tutto ciò che cambia tra i sistemi: dove vanno i salvataggi,
+se il gioco può chiudersi, quali controlli esistono, come si scrive un nome. Le scene fanno
+domande ("posso uscire?") e non controllano mai su quale sistema si trovano.
+
+| Progetto | Classe di piattaforma | Salvataggi | Resta fuori |
+|---|---|---|---|
+| `src/CrappyBird` | `DesktopPlatform` | File | — |
+| `src/CrappyBird.Web` | `WebPlatform` | `localStorage` del browser | Catture, "Esci" |
+| `src/CrappyBird.Android` | `AndroidPlatform` | File dell'applicazione | Catture, opzioni della finestra |
+
+I progetti web e Android includono i file del progetto desktop, invece di fare riferimento a
+una libreria, perché ognuno compila con un pacchetto MonoGame diverso.
+
 
 C'è un solo progetto di gioco: i livelli sono separati per cartella e namespace, non per
 assembly. Basta per un gioco di queste dimensioni e mantiene semplice la build.

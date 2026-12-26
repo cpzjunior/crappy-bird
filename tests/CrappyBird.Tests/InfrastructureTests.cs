@@ -176,8 +176,10 @@ public class JsonFileStoreTests : IDisposable
 
     private string FilePath(string name) => Path.Combine(_directory, name);
 
+    private FileSaves Storage() => new(new SaveFolder(_directory, IsTemporary: false));
+
     private JsonFileStore<GameSettings> SettingsStore() =>
-        new(FilePath("settings.json"), settings => settings.Sanitize(LanguageCatalog.Codes));
+        new(Storage(), "settings.json", settings => settings.Sanitize(LanguageCatalog.Codes));
 
     public void Dispose()
     {
@@ -259,7 +261,7 @@ public class JsonFileStoreTests : IDisposable
     [Fact]
     public void Career_round_trip_keeps_profile_reputation_titles_chapters_and_run()
     {
-        var store = new JsonFileStore<CareerProgress>(FilePath("career.json"), career => career.Sanitize());
+        var store = new JsonFileStore<CareerProgress>(Storage(), "career.json", career => career.Sanitize());
         var career = new CareerProgress { Profile = new PlayerProfile("Pidge"), Reputation = 95 };
         career.Titles.Add(CareerStage.Park);
         career.SeenChapters.Add(CareerStage.Downtown);
@@ -277,9 +279,51 @@ public class JsonFileStoreTests : IDisposable
     }
 
     [Fact]
+    public void Saves_of_version_1_2_still_load()
+    {
+        Directory.CreateDirectory(_directory);
+        File.WriteAllText(FilePath("settings.json"), """
+            {
+              "Language": "pt-BR", "MasterVolume": 80, "MusicVolume": 60, "SfxVolume": 80,
+              "Control": "Mouse", "Fullscreen": true, "Theme": "Sunset", "VisualEffects": true,
+              "FreeFlight": { "Scenery": "Beach", "Speed": "Fast", "GapSize": "Large", "Modifier": "Hawks" }
+            }
+            """);
+        File.WriteAllText(FilePath("career.json"), """
+            {
+              "Profile": { "Name": "Ana" }, "Reputation": 40, "Titles": [ "Park" ],
+              "SeenChapters": [ "Park", "Downtown" ],
+              "CurrentRun": { "Stage": "Downtown", "Seed": 1840211, "RoundsWon": 1 }, "Rank": "Rookie"
+            }
+            """);
+        File.WriteAllText(FilePath("shop.json"), """
+            {
+              "Coins": 600, "TotalEarned": 1000, "Owned": [ "Hat.TopHat" ],
+              "Look": { "Plumage": "Gray", "Hat": "TopHat", "Eyewear": "None", "Bomb": "Classic", "Trail": "None" }
+            }
+            """);
+        File.WriteAllText(FilePath("records.json"), """{ "BestScores": { "Park": 321, "StormyNight": 88 } }""");
+
+        var settings = SettingsStore().Load();
+        var career = new JsonFileStore<CareerProgress>(Storage(), "career.json", progress => progress.Sanitize()).Load();
+        var shop = new JsonFileStore<ShopProgress>(Storage(), "shop.json", progress => progress.Sanitize()).Load();
+        var records = new JsonFileStore<FlightRecords>(Storage(), "records.json", best => best.Sanitize()).Load();
+
+        Assert.Equal(ControlScheme.Mouse, settings.Control);
+        Assert.Equal(ThemeId.Sunset, settings.Theme);
+        Assert.Equal(FlightModifier.Hawks, settings.FreeFlight.Modifier);
+        Assert.Equal(new PlayerProfile("Ana"), career.Profile);
+        Assert.Equal(new[] { CareerStage.Park }, career.Titles);
+        Assert.Equal(1840211, career.CurrentRun!.Seed);
+        Assert.Equal(600, shop.Coins);
+        Assert.Equal(Hat.TopHat, shop.Look.Hat);
+        Assert.Equal(88, records.BestOf(Scenery.StormyNight));
+    }
+
+    [Fact]
     public void Shop_round_trip_keeps_coins_items_and_look()
     {
-        var store = new JsonFileStore<ShopProgress>(FilePath("shop.json"), shop => shop.Sanitize());
+        var store = new JsonFileStore<ShopProgress>(Storage(), "shop.json", shop => shop.Sanitize());
         var shop = new ShopProgress();
         shop.Earn(1000);
         shop.Buy(ShopCatalog.Find("Hat.TopHat")!);
@@ -296,7 +340,7 @@ public class JsonFileStoreTests : IDisposable
     [Fact]
     public void Records_round_trip()
     {
-        var store = new JsonFileStore<FlightRecords>(FilePath("records.json"), records => records.Sanitize());
+        var store = new JsonFileStore<FlightRecords>(Storage(), "records.json", records => records.Sanitize());
         var records = new FlightRecords();
         records.Submit(Scenery.Beach, 1234);
         store.Save(records);
@@ -354,7 +398,7 @@ public class SaveFolderTests : IDisposable
     public void Without_any_place_saves_are_temporary_but_still_work()
     {
         var folder = SaveFolder.Choose(new[] { () => string.Empty }, Place("temporary"));
-        var store = new JsonFileStore<GameSettings>(folder.PathOf("settings.json"));
+        var store = new JsonFileStore<GameSettings>(new FileSaves(folder), "settings.json");
 
         store.Save(new GameSettings { MusicVolume = 10 });
 

@@ -25,6 +25,7 @@ public sealed class ShopScene : Scene
     private string? _message;
     private Color _messageColor;
     private float _messageTimer;
+    private bool _touchLayout;
     private float _time;
     private float _sinceFlap = 1f;
 
@@ -50,6 +51,12 @@ public sealed class ShopScene : Scene
 
         _messageTimer = MathF.Max(0f, _messageTimer - deltaSeconds);
         Services.Backdrop.Update(deltaSeconds);
+        if (_touchLayout != Input.UsingTouch)
+        {
+            // The buttons for fingers need the sides of the screen, so everything moves closer.
+            BuildMenu(_menu.SelectedIndex);
+        }
+
         _menu.Update(Input, Services.Audio);
     }
 
@@ -63,24 +70,26 @@ public sealed class ShopScene : Scene
 
         // The preview: the pigeon wearing the highlighted item over what it already wears.
         var preview = SelectedItem() is { } item ? ShopCatalog.Wear(Services.PlayerLook, item) : Services.PlayerLook;
-        renderer.FillRect(60f, 120f, 400f, 440f, theme.Panel * 0.6f);
+        var (left, width) = _touchLayout ? (212f, 260f) : (60f, 400f);
+        var center = left + width / 2f;
+        renderer.FillRect(left, 120f, width, 440f, theme.Panel * 0.6f);
         var bob = MathF.Sin(_time * 2f) * 6f;
-        BirdArt.DrawBird(renderer, new Vector2(260f, 320f + bob), -0.08f, _sinceFlap, preview, _time, 1f, 3.2f);
-        renderer.FillRect(60f, 450f, 400f, 110f, theme.Panel * 0.5f);
-        BirdArt.DrawBomb(renderer, new Vector2(150f, 505f), preview.Bomb, _time);
-        renderer.DrawText(renderer.UiFont, Text.Get($"item.Bomb.{preview.Bomb}"), new Vector2(180f, 490f), theme.TextDim, TextAlign.Left, 0.6f);
+        BirdArt.DrawBird(renderer, new Vector2(center, 320f + bob), -0.08f, _sinceFlap, preview, _time, 1f, _touchLayout ? 2.2f : 3.2f);
+        renderer.FillRect(left, 450f, width, 110f, theme.Panel * 0.5f);
+        BirdArt.DrawBomb(renderer, new Vector2(_touchLayout ? left + 30f : 150f, 505f), preview.Bomb, _time);
+        renderer.DrawText(renderer.UiFont, Text.Get($"item.Bomb.{preview.Bomb}"), new Vector2(_touchLayout ? left + 54f : 180f, 490f), theme.TextDim, TextAlign.Left, 0.6f);
 
         _menu.Draw(renderer);
 
         var stats = Text.Format("shop.progress", OwnedCount(), ShopCatalog.All.Count, Services.Shop.TotalEarned);
-        renderer.DrawText(renderer.UiFont, stats, new Vector2(260f, 575f), theme.TextDim, TextAlign.Center, 0.55f);
+        renderer.DrawText(renderer.UiFont, stats, new Vector2(center, 575f), theme.TextDim, TextAlign.Center, 0.55f);
 
         if (_messageTimer > 0f && _message is not null)
         {
-            renderer.DrawText(renderer.UiFont, _message, new Vector2(860f, 612f), _messageColor * MathF.Min(1f, _messageTimer * 2f), TextAlign.Center, 0.75f);
+            renderer.DrawText(renderer.UiFont, _message, new Vector2(_touchLayout ? 640f : 860f, 612f), _messageColor * MathF.Min(1f, _messageTimer * 2f), TextAlign.Center, 0.75f);
         }
 
-        ScreenDrawing.DrawFooter(renderer, Text.Get("shop.hint"));
+        ScreenDrawing.DrawFooter(renderer, Services.Hint("shop.hint"));
     }
 
     /// <summary>
@@ -92,7 +101,8 @@ public sealed class ShopScene : Scene
         _shelfItems.Clear();
         _shelfItems.AddRange(ShopCatalog.InCategory(_category));
 
-        var menu = new Menu { CenterX = 860f, Top = 110f, Width = 700f, RowHeight = 44f, TextScale = 0.82f, OnBack = GoBack }
+        _touchLayout = Input.UsingTouch;
+        var menu = new Menu { CenterX = _touchLayout ? 780f : 860f, Top = 110f, Width = _touchLayout ? 580f : 700f, RowHeight = 44f, TextScale = 0.82f, OnBack = GoBack }
             .Add(new ChoiceItem<ShopCategory>(
                 () => Text.Get("shop.shelf"),
                 Enum.GetValues<ShopCategory>(),

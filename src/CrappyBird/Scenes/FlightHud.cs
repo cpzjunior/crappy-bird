@@ -258,7 +258,7 @@ public sealed class FlightHud
         {
             renderer.FillRect(0f, 640f, 1280f, 50f, theme.Panel * 0.8f);
             var name = _setup.Rival?.Name ?? string.Empty;
-            renderer.DrawText(renderer.UiFont, Text.Format("flight.spectating", name), new Vector2(640f, 652f), theme.Text, TextAlign.Center, 0.65f);
+            renderer.DrawText(renderer.UiFont, Text.Format(_services.HintKey("flight.spectating"), name), new Vector2(640f, 652f), theme.Text, TextAlign.Center, 0.65f);
         }
 
         if (flight.Phase == FlightPhase.Over && flight.Result is { } result)

@@ -173,6 +173,65 @@ copia con `GetData` y escribe los píxeles en bruto en la entrada estándar de u
 </tr>
 </table>
 
+## Generar las versiones de navegador y Android
+
+Las dos compilan los mismos archivos del juego de escritorio; cada proyecto solo añade un punto
+de entrada y una clase de plataforma. No están en la solución, porque necesitan herramientas
+extra y el juego de escritorio no.
+
+### Navegador
+
+**Usa:** el proyecto `src/CrappyBird.Web`, .NET compilado a WebAssembly y una versión preliminar
+de MonoGame, la primera con soporte web.
+
+**Instala**, solo una vez (`dotnet-serve` es un pequeño servidor web para probar):
+
+```bash
+dotnet workload restore src/CrappyBird.Web/CrappyBird.Web.csproj
+dotnet tool install -g dotnet-serve
+```
+
+**Genera y prueba:**
+
+```bash
+dotnet publish src/CrappyBird.Web -c Release -o artifacts/web
+dotnet serve -d artifacts/web/wwwroot -p 8080
+```
+
+Abre `http://localhost:8080`. Abrir `index.html` desde el disco no funciona. Para publicar, sube el
+contenido de `artifacts/web/wwwroot` a itch.io o GitHub Pages tal cual. Las partidas se guardan en
+el navegador del jugador.
+
+### Android
+
+**Usa:** el proyecto `src/CrappyBird.Android`, el MonoGame estable, el Android SDK y un JDK. Visual
+Studio no es necesario.
+
+**Instala**, solo una vez. El segundo comando descarga el Android SDK y el JDK en `C:\android` y
+acepta las licencias de Android; los dos últimos le dicen al build dónde están. En Linux y macOS,
+cambia las carpetas y define las dos variables en tu shell.
+
+```powershell
+dotnet workload install android
+dotnet build src/CrappyBird.Android -t:InstallAndroidDependencies -f net10.0-android "-p:AndroidSdkDirectory=C:\android\sdk" "-p:JavaSdkDirectory=C:\android\jdk" -p:AcceptAndroidSDKLicenses=True
+[Environment]::SetEnvironmentVariable('ANDROID_HOME', 'C:\android\sdk', 'User')
+[Environment]::SetEnvironmentVariable('JAVA_HOME', 'C:\android\jdk', 'User')
+```
+
+Después, abre una terminal nueva. Si usas Visual Studio, su carga de trabajo de desarrollo de .NET
+MAUI sustituye este paso.
+
+**Genera y prueba**, con un teléfono conectado (depuración USB activada) o un emulador abierto:
+
+```bash
+dotnet build src/CrappyBird.Android -t:Run
+```
+
+Para obtener un `.apk` y copiarlo al teléfono, usa `./scripts/publish.ps1 -Android`
+([Publicar una release](#publicar-una-release)).
+
+Para admitir otro sistema, implementa `Platform/IGamePlatform.cs` en un proyecto como estos.
+
 ## Publicar una release
 
 `scripts/publish.ps1` genera los paquetes que descargan los jugadores. Funciona con
@@ -192,8 +251,9 @@ Linux y macOS son `.tar.gz`, que conserva el permiso para ejecutar el juego. El 
 no está notarizado por Apple, así que la primera vez el jugador debe autorizarlo en los
 ajustes de privacidad y seguridad del sistema.
 
-El script viene de la skill y encuentra solo el proyecto, el nombre y la versión. Las opciones
-`-Web` y `-Android` necesitan un proyecto para esa plataforma, que este juego todavía no
-tiene.
+El script viene de la skill y encuentra solo el proyecto, el nombre y la versión. `-Web` añade
+la versión de navegador en `.zip` y `-Android` añade un `.apk`, firmado con la clave de debug
+del ordenador que lo genera: el teléfono solo actualiza el juego si el `.apk` nuevo tiene la
+misma clave.
 
 Siguiente: [4. Carrera y tienda](../04-career-and-shop/README.es.md)

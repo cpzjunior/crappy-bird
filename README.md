@@ -69,8 +69,16 @@ Click an image to open the video.
 
 ## Requirements
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download)
-- Windows, Linux or macOS (MonoGame DesktopGL)
+The desktop game only needs the [.NET 10 SDK](https://dotnet.microsoft.com/download). The other
+versions are optional:
+
+| Version | Project | MonoGame | Install besides .NET |
+|---|---|---|---|
+| Desktop (Windows, Linux, macOS) | `src/CrappyBird` | DesktopGL 3.8.6.1 | Nothing |
+| Browser | `src/CrappyBird.Web` | WebGL2 3.8.7-preview.1 (a preview) | `wasm-tools` workload |
+| Android 9 or newer | `src/CrappyBird.Android` | Android 3.8.6.1 | `android` workload, Android SDK and a JDK |
+
+The commands are in [Build the browser and Android versions](docs/03-how-to/README.md#build-the-browser-and-android-versions).
 
 ## Run
 
@@ -84,15 +92,15 @@ builds the fonts.
 
 ## How to play
 
-| | Keyboard | Mouse | Gamepad |
-|---|---|---|---|
-| Flap | Space, W or Up | Left click | A or RB |
-| Drop a bomb | S, Down or P | Right click | X, B or RT |
-| Menus | Arrows, Enter, Esc | Hover, click, wheel | D-pad, A, B |
-| Pause | Esc | — | Start |
-| Fullscreen | F11 or Alt+Enter | — | — |
-| Screenshot | F2 | — | — |
-| Record video (needs ffmpeg) | F3 | — | — |
+| | Keyboard | Mouse | Gamepad | Touch |
+|---|---|---|---|---|
+| Flap | Space, W or Up | Left click | A or RB | Tap anywhere |
+| Drop a bomb | S, Down or P | Right click | X, B or RT | Round button at the left |
+| Menus | Arrows, Enter, Esc | Hover, click, wheel | D-pad, A, B | Buttons on the screen, or tap a row twice |
+| Pause | Esc | — | Start | Button at the left |
+| Fullscreen | F11 or Alt+Enter | — | — | — |
+| Screenshot | F2 | — | — | — |
+| Record video (needs ffmpeg) | F3 | — | — | — |
 
 The keyboard is the default; change it in **Options**. Keep flapping to stay in the air and
 fly through the openings; touching a pillar, the ground or a hawk ends the flight. A bomb

@@ -73,8 +73,16 @@ Clique numa imagem para abrir o vídeo.
 
 ## Requisitos
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download)
-- Windows, Linux ou macOS (MonoGame DesktopGL)
+O jogo de desktop só precisa do [.NET 10 SDK](https://dotnet.microsoft.com/download). As outras
+versões são opcionais:
+
+| Versão | Projeto | MonoGame | O que instalar além do .NET |
+|---|---|---|---|
+| Desktop (Windows, Linux, macOS) | `src/CrappyBird` | DesktopGL 3.8.6.1 | Nada |
+| Navegador | `src/CrappyBird.Web` | WebGL2 3.8.7-preview.1 (uma prévia) | Workload `wasm-tools` |
+| Android 9 ou mais novo | `src/CrappyBird.Android` | Android 3.8.6.1 | Workload `android`, Android SDK e um JDK |
+
+Os comandos estão em [Gerar as versões de navegador e Android](docs/03-how-to/README.pt-BR.md#gerar-as-versões-de-navegador-e-android).
 
 ## Executar
 
@@ -88,15 +96,15 @@ O primeiro build restaura as ferramentas de conteúdo do MonoGame
 
 ## Como jogar
 
-| | Teclado | Mouse | Controle |
-|---|---|---|---|
-| Bater as asas | Espaço, W ou Cima | Clique esquerdo | A ou RB |
-| Soltar uma bomba | S, Baixo ou P | Clique direito | X, B ou RT |
-| Menus | Setas, Enter, Esc | Passar, clicar, roda | D-pad, A, B |
-| Pausa | Esc | — | Start |
-| Tela cheia | F11 ou Alt+Enter | — | — |
-| Screenshot | F2 | — | — |
-| Gravar vídeo (precisa do ffmpeg) | F3 | — | — |
+| | Teclado | Mouse | Controle | Toque |
+|---|---|---|---|---|
+| Bater as asas | Espaço, W ou Cima | Clique esquerdo | A ou RB | Toque em qualquer lugar |
+| Soltar uma bomba | S, Baixo ou P | Clique direito | X, B ou RT | Botão redondo à esquerda |
+| Menus | Setas, Enter, Esc | Passar, clicar, roda | D-pad, A, B | Botões na tela, ou dois toques na linha |
+| Pausa | Esc | — | Start | Botão à esquerda |
+| Tela cheia | F11 ou Alt+Enter | — | — | — |
+| Screenshot | F2 | — | — | — |
+| Gravar vídeo (precisa do ffmpeg) | F3 | — | — | — |
 
 O teclado é o padrão; mude em **Opções**. Continue batendo as asas para ficar no ar e passe
 pelas passagens; encostar num pilar, no chão ou num gavião termina o voo. A bomba mantém

@@ -75,8 +75,16 @@ Haz clic en una imagen para abrir el vídeo.
 
 ## Requisitos
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download)
-- Windows, Linux o macOS (MonoGame DesktopGL)
+El juego de escritorio solo necesita el [.NET 10 SDK](https://dotnet.microsoft.com/download). Las
+otras versiones son opcionales:
+
+| Versión | Proyecto | MonoGame | Qué instalar además de .NET |
+|---|---|---|---|
+| Escritorio (Windows, Linux, macOS) | `src/CrappyBird` | DesktopGL 3.8.6.1 | Nada |
+| Navegador | `src/CrappyBird.Web` | WebGL2 3.8.7-preview.1 (versión preliminar) | Workload `wasm-tools` |
+| Android 9 o posterior | `src/CrappyBird.Android` | Android 3.8.6.1 | Workload `android`, Android SDK y un JDK |
+
+Los comandos están en [Generar las versiones de navegador y Android](docs/03-how-to/README.es.md#generar-las-versiones-de-navegador-y-android).
 
 ## Ejecutar
 
@@ -90,15 +98,15 @@ La primera compilación restaura las herramientas de contenido de MonoGame
 
 ## Cómo jugar
 
-| | Teclado | Ratón | Mando |
-|---|---|---|---|
-| Aletear | Espacio, W o Arriba | Clic izquierdo | A o RB |
-| Soltar una bomba | S, Abajo o P | Clic derecho | X, B o RT |
-| Menús | Flechas, Enter, Esc | Pasar, clic, rueda | Cruceta, A, B |
-| Pausa | Esc | — | Start |
-| Pantalla completa | F11 o Alt+Enter | — | — |
-| Captura de pantalla | F2 | — | — |
-| Grabar vídeo (requiere ffmpeg) | F3 | — | — |
+| | Teclado | Ratón | Mando | Táctil |
+|---|---|---|---|---|
+| Aletear | Espacio, W o Arriba | Clic izquierdo | A o RB | Toca en cualquier lugar |
+| Soltar una bomba | S, Abajo o P | Clic derecho | X, B o RT | Botón redondo a la izquierda |
+| Menús | Flechas, Enter, Esc | Pasar, clic, rueda | Cruceta, A, B | Botones en la pantalla, o dos toques en la fila |
+| Pausa | Esc | — | Start | Botón a la izquierda |
+| Pantalla completa | F11 o Alt+Enter | — | — | — |
+| Captura de pantalla | F2 | — | — | — |
+| Grabar vídeo (requiere ffmpeg) | F3 | — | — | — |
 
 El teclado es el control por defecto; cámbialo en **Opciones**. Sigue aleteando para
 mantenerte en el aire y pasa por los pasos; tocar un pilar, el suelo o un halcón termina el

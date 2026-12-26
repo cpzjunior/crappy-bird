@@ -114,7 +114,7 @@ public sealed class ChampionScene : Scene
             { } next when Services.Career.IsUnlocked(next) => Text.Format("bracket.unlocked", CareerText.StageName(Text, next)),
             { } next => $"{CareerText.StageName(Text, next)}: {CareerText.LockReason(Text, Services.Career, next)}",
         };
-        renderer.DrawText(renderer.UiFont, message, new Vector2(640f, 437f + height), theme.Good, TextAlign.Center, 0.75f);
+        renderer.DrawWrapped(renderer.UiFont, message, 640f, 437f + height, 960f, theme.Good, 0.75f);
 
         _menu.Draw(renderer);
     }

@@ -61,11 +61,27 @@ Por que isso importa:
 | `Scenes/Career/` | Central da carreira, capítulos, confronto, chave, troféu, perfil | Aplicação |
 | `UI/` | O widget `Menu` usado por todas as telas | Componentes de UI |
 | `Rendering/` | Primitivas de desenho e texto, temas, a câmera, a arte do pombo e do mundo | Infraestrutura (saída) |
-| `Input/` | Teclado, mouse, controle e texto digitado | Infraestrutura (entrada) |
+| `Input/` | Teclado, mouse, controle, toque e texto digitado | Infraestrutura (entrada) |
+| `Platform/` | O que muda entre desktop, navegador e Android | Adaptadores (portas) |
 | `Audio/`, `Audio/Music/` | Efeitos sonoros e música sintetizados em código | Infraestrutura |
 | `Localization/` | Traduções carregadas de `Content/Lang/*.json` | Infraestrutura |
 | `Settings/` | Preferências e saves em JSON | Infraestrutura (persistência) |
 | `CrappyBirdGame.cs` | Cria e conecta tudo | Composition root (o `Program.cs` de uma API) |
+
+## Um jogo, várias plataformas
+
+`Platform/IGamePlatform.cs` lista tudo o que muda entre os sistemas: onde ficam os saves, se o
+jogo pode fechar, quais controles existem, como se digita um nome. As cenas fazem perguntas
+("posso sair?") e nunca verificam em que sistema estão.
+
+| Projeto | Classe de plataforma | Saves | Fica de fora |
+|---|---|---|---|
+| `src/CrappyBird` | `DesktopPlatform` | Arquivos | — |
+| `src/CrappyBird.Web` | `WebPlatform` | `localStorage` do navegador | Capturas, "Sair" |
+| `src/CrappyBird.Android` | `AndroidPlatform` | Arquivos do aplicativo | Capturas, opções de janela |
+
+Os projetos web e Android incluem os arquivos do projeto de desktop, em vez de referenciar uma
+biblioteca, porque cada um compila com um pacote diferente do MonoGame.
 
 Há um único projeto de jogo: as camadas são separadas por pasta e namespace, não por
 assembly. Isso basta para um jogo deste tamanho e mantém o build simples.
